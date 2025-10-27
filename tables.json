@@ -1,0 +1,5012 @@
+[
+  {
+    "type": "Fish",
+    "biome": "Reef",
+    "name": "Triggerfish",
+    "length_cm": {
+      "min": 20,
+      "max": 30
+    },
+    "icon": "icons/items/triggerfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Ocean",
+    "name": "Albacore",
+    "length_cm": {
+      "min": 50,
+      "max": 140
+    },
+    "icon": "icons/items/albacore.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Mountains",
+    "name": "Alligator Gar",
+    "length_cm": {
+      "min": 100,
+      "max": 250
+    },
+    "icon": "icons/items/alligator_gar.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "River",
+    "name": "Amur Pike",
+    "length_cm": {
+      "min": 50,
+      "max": 110
+    },
+    "icon": "icons/items/amur_pike.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Shallow Ocean",
+    "name": "Anchovy",
+    "length_cm": {
+      "min": 8,
+      "max": 15
+    },
+    "icon": "icons/items/anchovy.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Rainforest",
+    "name": "Arapaima",
+    "length_cm": {
+      "min": 200,
+      "max": 300
+    },
+    "icon": "icons/items/arapaima.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Frozen Ocean",
+    "name": "Arctic Charr",
+    "length_cm": {
+      "min": 30,
+      "max": 80
+    },
+    "icon": "icons/items/arctic_charr.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Snowy Mountains",
+    "name": "Arctic Grayling",
+    "length_cm": {
+      "min": 25,
+      "max": 60
+    },
+    "icon": "icons/items/arctic_grayling.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Frozen Ocean",
+    "name": "Arctic Skate",
+    "length_cm": {
+      "min": 50,
+      "max": 120
+    },
+    "icon": "icons/items/arctic_skate.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Savannah",
+    "name": "Arowana",
+    "length_cm": {
+      "min": 50,
+      "max": 100
+    },
+    "icon": "icons/items/arowana.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Barrens",
+    "name": "Arroyo Chub",
+    "length_cm": {
+      "min": 8,
+      "max": 20
+    },
+    "icon": "icons/items/arroyo_chub.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Fiery Wastes",
+    "name": "Ashen Pupfish",
+    "length_cm": {
+      "min": 4,
+      "max": 7
+    },
+    "icon": "icons/items/ashen_pupfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Volcano",
+    "name": "Ashscale Tilapia",
+    "length_cm": {
+      "min": 20,
+      "max": 40
+    },
+    "icon": "icons/items/ashscale_tilapia.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Glacier",
+    "name": "Asp",
+    "length_cm": {
+      "min": 40,
+      "max": 80
+    },
+    "icon": "icons/items/asp.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Cove",
+    "name": "Ballan Wrasse",
+    "length_cm": {
+      "min": 25,
+      "max": 65
+    },
+    "icon": "icons/items/ballan_wrasse.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Savannah",
+    "name": "Banded Jewelfish",
+    "length_cm": {
+      "min": 8,
+      "max": 12
+    },
+    "icon": "icons/items/banded_jewelfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Rainforest",
+    "name": "Banded Leporinus",
+    "length_cm": {
+      "min": 15,
+      "max": 30
+    },
+    "icon": "icons/items/banded_leporinus.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Hills",
+    "name": "Barbel",
+    "length_cm": {
+      "min": 30,
+      "max": 80
+    },
+    "icon": "icons/items/barbel.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Tropical Coast",
+    "name": "Barracuda",
+    "length_cm": {
+      "min": 60,
+      "max": 200
+    },
+    "icon": "icons/items/barracuda.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Oasis",
+    "name": "Barramundi",
+    "length_cm": {
+      "min": 40,
+      "max": 120
+    },
+    "icon": "icons/items/barramundi.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Beach",
+    "name": "Barred Surfperch",
+    "length_cm": {
+      "min": 15,
+      "max": 45
+    },
+    "icon": "icons/items/barred_surfperch.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Barrens",
+    "name": "Barrens Pupfish",
+    "length_cm": {
+      "min": 4,
+      "max": 7
+    },
+    "icon": "icons/items/barrens_pupfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Volcano",
+    "name": "Basalt Snapper",
+    "length_cm": {
+      "min": 25,
+      "max": 60
+    },
+    "icon": "icons/items/basalt_snapper.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Frozen Ocean",
+    "name": "Beaked Redfish",
+    "length_cm": {
+      "min": 30,
+      "max": 60
+    },
+    "icon": "icons/items/beaked_redfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Ocean",
+    "name": "Bigeye Tuna",
+    "length_cm": {
+      "min": 80,
+      "max": 200
+    },
+    "icon": "icons/items/bigeye_tuna.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Hills",
+    "name": "Bitterling",
+    "length_cm": {
+      "min": 5,
+      "max": 8
+    },
+    "icon": "icons/items/bitterling.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Wetlands",
+    "name": "Black Bullhead",
+    "length_cm": {
+      "min": 20,
+      "max": 45
+    },
+    "icon": "icons/items/black_bullhead.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Plains",
+    "name": "Black Crappie",
+    "length_cm": {
+      "min": 15,
+      "max": 38
+    },
+    "icon": "icons/items/black_crappie.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Marsh",
+    "name": "Black Drum",
+    "length_cm": {
+      "min": 25,
+      "max": 60
+    },
+    "icon": "icons/items/black_drum.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Cove",
+    "name": "Black Goby",
+    "length_cm": {
+      "min": 6,
+      "max": 12
+    },
+    "icon": "icons/items/black_goby.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Rainforest",
+    "name": "Black Piranha",
+    "length_cm": {
+      "min": 25,
+      "max": 45
+    },
+    "icon": "icons/items/black_piranha.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Kelp Forest",
+    "name": "Black Rockfish",
+    "length_cm": {
+      "min": 30,
+      "max": 64
+    },
+    "icon": "icons/items/black_rockfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Ocean",
+    "name": "Blackfin Tuna",
+    "length_cm": {
+      "min": 40,
+      "max": 100
+    },
+    "icon": "icons/items/blackfin_tuna.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Fiery Wastes",
+    "name": "Blazeguard Tilapia",
+    "length_cm": {
+      "min": 20,
+      "max": 45
+    },
+    "icon": "icons/items/blazeguard_tilapia.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Hills",
+    "name": "Bleak",
+    "length_cm": {
+      "min": 10,
+      "max": 25
+    },
+    "icon": "icons/items/bleak.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Ice Wastes",
+    "name": "Blizzfin Sculpin",
+    "length_cm": {
+      "min": 8,
+      "max": 15
+    },
+    "icon": "icons/items/blizzfin_sculpin.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "River",
+    "name": "Blue Catfish",
+    "length_cm": {
+      "min": 50,
+      "max": 165
+    },
+    "icon": "icons/items/blue_catfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Ocean",
+    "name": "Blue Marlin",
+    "length_cm": {
+      "min": 180,
+      "max": 500
+    },
+    "icon": "icons/items/blue_marlin.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Kelp Forest",
+    "name": "Blue Rockfish",
+    "length_cm": {
+      "min": 25,
+      "max": 55
+    },
+    "icon": "icons/items/blue_rockfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Shallow Ocean",
+    "name": "Blue Runner",
+    "length_cm": {
+      "min": 25,
+      "max": 65
+    },
+    "icon": "icons/items/blue_runner.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Ocean",
+    "name": "Blue Shark",
+    "length_cm": {
+      "min": 150,
+      "max": 380
+    },
+    "icon": "icons/items/blue_shark.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Oasis",
+    "name": "Blue Tilapia",
+    "length_cm": {
+      "min": 20,
+      "max": 40
+    },
+    "icon": "icons/items/blue_tilapia.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Shallow Ocean",
+    "name": "Bluefish",
+    "length_cm": {
+      "min": 30,
+      "max": 100
+    },
+    "icon": "icons/items/bluefish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Plains",
+    "name": "Bluegill",
+    "length_cm": {
+      "min": 10,
+      "max": 28
+    },
+    "icon": "icons/items/bluegill.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Mountains",
+    "name": "Bluntnose Minnow",
+    "length_cm": {
+      "min": 5,
+      "max": 10
+    },
+    "icon": "icons/items/bluntnose_minnow.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Archipelago",
+    "name": "Bonefish",
+    "length_cm": {
+      "min": 30,
+      "max": 80
+    },
+    "icon": "icons/items/bonefish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Ocean",
+    "name": "Bonito",
+    "length_cm": {
+      "min": 40,
+      "max": 90
+    },
+    "icon": "icons/items/bonito.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Barrens",
+    "name": "Bonytail Chub",
+    "length_cm": {
+      "min": 30,
+      "max": 60
+    },
+    "icon": "icons/items/bonytail_chub.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Wetlands",
+    "name": "Bowfin",
+    "length_cm": {
+      "min": 45,
+      "max": 109
+    },
+    "icon": "icons/items/bowfin.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Volcano",
+    "name": "Brimstone Bass",
+    "length_cm": {
+      "min": 25,
+      "max": 55
+    },
+    "icon": "icons/items/brimstone_bass.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Rainforest",
+    "name": "Bristlenose Pleco",
+    "length_cm": {
+      "min": 10,
+      "max": 15
+    },
+    "icon": "icons/items/bristlenose_pleco.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Mountains",
+    "name": "Broad Whitefish",
+    "length_cm": {
+      "min": 40,
+      "max": 90
+    },
+    "icon": "icons/items/broad_whitefish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Hills",
+    "name": "Brook Trout",
+    "length_cm": {
+      "min": 18,
+      "max": 45
+    },
+    "icon": "icons/items/brook_trout.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Wetlands",
+    "name": "Brown Bullhead",
+    "length_cm": {
+      "min": 20,
+      "max": 55
+    },
+    "icon": "icons/items/brown_bullhead.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Hills",
+    "name": "Brown Trout",
+    "length_cm": {
+      "min": 25,
+      "max": 80
+    },
+    "icon": "icons/items/brown_trout.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Ice Wastes",
+    "name": "Brumal Eelpout",
+    "length_cm": {
+      "min": 20,
+      "max": 60
+    },
+    "icon": "icons/items/brumal_eelpout.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Forest",
+    "name": "Bull Trout",
+    "length_cm": {
+      "min": 35,
+      "max": 100
+    },
+    "icon": "icons/items/bull_trout.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Glacier",
+    "name": "Burbot",
+    "length_cm": {
+      "min": 40,
+      "max": 120
+    },
+    "icon": "icons/items/burbot.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Desert",
+    "name": "Butterfly Splitfin",
+    "length_cm": {
+      "min": 6,
+      "max": 12
+    },
+    "icon": "icons/items/butterfly_splitfin.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Reef",
+    "name": "Butterflyfish",
+    "length_cm": {
+      "min": 15,
+      "max": 20
+    },
+    "icon": "icons/items/butterflyfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Kelp Forest",
+    "name": "Cabezon",
+    "length_cm": {
+      "min": 45,
+      "max": 100
+    },
+    "icon": "icons/items/cabezon.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Fiery Wastes",
+    "name": "Cairn Goby",
+    "length_cm": {
+      "min": 4,
+      "max": 9
+    },
+    "icon": "icons/items/cairn_goby.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Beach",
+    "name": "California Corbina",
+    "length_cm": {
+      "min": 30,
+      "max": 60
+    },
+    "icon": "icons/items/california_corbina.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Glacier",
+    "name": "Capelin",
+    "length_cm": {
+      "min": 12,
+      "max": 25
+    },
+    "icon": "icons/items/capelin.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Shallow Ocean",
+    "name": "Cero Mackerel",
+    "length_cm": {
+      "min": 40,
+      "max": 80
+    },
+    "icon": "icons/items/cero_mackerel.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Wetlands",
+    "name": "Chain Pickerel",
+    "length_cm": {
+      "min": 30,
+      "max": 75
+    },
+    "icon": "icons/items/chain_pickerel.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Plains",
+    "name": "Channel Catfish",
+    "length_cm": {
+      "min": 30,
+      "max": 120
+    },
+    "icon": "icons/items/channel_catfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Frozen Ocean",
+    "name": "Chill Shark",
+    "length_cm": {
+      "min": 250,
+      "max": 640
+    },
+    "icon": "icons/items/chill_shark.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Ice Shelf",
+    "name": "Chillfin",
+    "length_cm": {
+      "min": 25,
+      "max": 55
+    },
+    "icon": "icons/items/chillfin.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Snowy Forest",
+    "name": "Chinook Salmon",
+    "length_cm": {
+      "min": 80,
+      "max": 150
+    },
+    "icon": "icons/items/chinook_salmon.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Reef",
+    "name": "Chromis",
+    "length_cm": {
+      "min": 8,
+      "max": 12
+    },
+    "icon": "icons/items/chromis.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Hills",
+    "name": "Chub",
+    "length_cm": {
+      "min": 20,
+      "max": 60
+    },
+    "icon": "icons/items/chub.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Rainforest",
+    "name": "Cichla Bass",
+    "length_cm": {
+      "min": 40,
+      "max": 100
+    },
+    "icon": "icons/items/cichla_bass.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Volcano",
+    "name": "Cinder Lamprey",
+    "length_cm": {
+      "min": 40,
+      "max": 80
+    },
+    "icon": "icons/items/cinder_lamprey.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Fiery Wastes",
+    "name": "Cinder Topminnow",
+    "length_cm": {
+      "min": 4,
+      "max": 7
+    },
+    "icon": "icons/items/cinder_topminnow.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Mountains",
+    "name": "Cisco",
+    "length_cm": {
+      "min": 20,
+      "max": 40
+    },
+    "icon": "icons/items/cisco.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Cliffs",
+    "name": "Cliff Haddock",
+    "length_cm": {
+      "min": 30,
+      "max": 69
+    },
+    "icon": "icons/items/cliff_haddock.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Oasis",
+    "name": "Climbing Perch",
+    "length_cm": {
+      "min": 15,
+      "max": 25
+    },
+    "icon": "icons/items/climbing_perch.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Reef",
+    "name": "Clownfish",
+    "length_cm": {
+      "min": 7,
+      "max": 11
+    },
+    "icon": "icons/items/clownfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Shallow Ocean",
+    "name": "Cobia",
+    "length_cm": {
+      "min": 40,
+      "max": 80
+    },
+    "icon": "icons/items/cobia.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Cliffs",
+    "name": "Cod",
+    "length_cm": {
+      "min": 30,
+      "max": 120
+    },
+    "icon": "icons/items/cod.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Snowy Forest",
+    "name": "Coho Salmon",
+    "length_cm": {
+      "min": 50,
+      "max": 90
+    },
+    "icon": "icons/items/coho_salmon.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Cove",
+    "name": "Common Blenny",
+    "length_cm": {
+      "min": 8,
+      "max": 15
+    },
+    "icon": "icons/items/common_blenny.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Medow",
+    "name": "Common Bream",
+    "length_cm": {
+      "min": 25,
+      "max": 75
+    },
+    "icon": "icons/items/common_bream.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Plains",
+    "name": "Common Carp",
+    "length_cm": {
+      "min": 30,
+      "max": 100
+    },
+    "icon": "icons/items/common_carp.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Hills",
+    "name": "Common Dace",
+    "length_cm": {
+      "min": 12,
+      "max": 30
+    },
+    "icon": "icons/items/common_dace.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Cove",
+    "name": "Common Goby",
+    "length_cm": {
+      "min": 4,
+      "max": 8
+    },
+    "icon": "icons/items/common_goby.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Medow",
+    "name": "Common Roach",
+    "length_cm": {
+      "min": 15,
+      "max": 45
+    },
+    "icon": "icons/items/common_roach.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Snowy Forest",
+    "name": "Common Sculpin",
+    "length_cm": {
+      "min": 5,
+      "max": 12
+    },
+    "icon": "icons/items/common_sculpin.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Forest",
+    "name": "Common Shiner",
+    "length_cm": {
+      "min": 9,
+      "max": 15
+    },
+    "icon": "icons/items/common_shiner.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Cliffs",
+    "name": "Conger Eel",
+    "length_cm": {
+      "min": 80,
+      "max": 300
+    },
+    "icon": "icons/items/conger_eel.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Desert",
+    "name": "Convict Cichlid",
+    "length_cm": {
+      "min": 10,
+      "max": 15
+    },
+    "icon": "icons/items/convict_cichlid.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Kelp Forest",
+    "name": "Copper Rockfish",
+    "length_cm": {
+      "min": 30,
+      "max": 58
+    },
+    "icon": "icons/items/copper_rockfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Marsh",
+    "name": "Corbina",
+    "length_cm": {
+      "min": 30,
+      "max": 60
+    },
+    "icon": "icons/items/corbina.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Volcano",
+    "name": "Corehound Cod",
+    "length_cm": {
+      "min": 30,
+      "max": 90
+    },
+    "icon": "icons/items/corehound_cod.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Cove",
+    "name": "Corkwing Wrasse",
+    "length_cm": {
+      "min": 12,
+      "max": 25
+    },
+    "icon": "icons/items/corkwing_wrasse.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Savannah",
+    "name": "Cornish Jack",
+    "length_cm": {
+      "min": 40,
+      "max": 100
+    },
+    "icon": "icons/items/cornish_jack.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Cove",
+    "name": "Cove Turbot",
+    "length_cm": {
+      "min": 20,
+      "max": 30
+    },
+    "icon": "icons/items/cove_turbot.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Forest",
+    "name": "Creek Chub",
+    "length_cm": {
+      "min": 10,
+      "max": 30
+    },
+    "icon": "icons/items/creek_chub.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Beach",
+    "name": "Croaker",
+    "length_cm": {
+      "min": 20,
+      "max": 50
+    },
+    "icon": "icons/items/croaker.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Medow",
+    "name": "Crucian Carp",
+    "length_cm": {
+      "min": 15,
+      "max": 45
+    },
+    "icon": "icons/items/crucian_carp.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Archipelago",
+    "name": "Cubera Snapper",
+    "length_cm": {
+      "min": 60,
+      "max": 160
+    },
+    "icon": "icons/items/cubera_snapper.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Cliffs",
+    "name": "Cuckoo Wrasse",
+    "length_cm": {
+      "min": 20,
+      "max": 35
+    },
+    "icon": "icons/items/cuckoo_wrasse.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "River",
+    "name": "Cutthroat Trout",
+    "length_cm": {
+      "min": 25,
+      "max": 70
+    },
+    "icon": "icons/items/cutthroat_trout.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Reef",
+    "name": "Damselfish",
+    "length_cm": {
+      "min": 12,
+      "max": 20
+    },
+    "icon": "icons/items/damselfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Desert",
+    "name": "Desert Killifish",
+    "length_cm": {
+      "min": 6,
+      "max": 12
+    },
+    "icon": "icons/items/desert_killifish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Barrens",
+    "name": "Devils Hole Pupfish",
+    "length_cm": {
+      "min": 3,
+      "max": 4
+    },
+    "icon": "icons/items/devils_hole_pupfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Swamp",
+    "name": "Dolly Varden",
+    "length_cm": {
+      "min": 25,
+      "max": 80
+    },
+    "icon": "icons/items/dolly_varden.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Savannah",
+    "name": "Dry Tilapia",
+    "length_cm": {
+      "min": 20,
+      "max": 60
+    },
+    "icon": "icons/items/dry_tilapia.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Ice Shelf",
+    "name": "Eelpout",
+    "length_cm": {
+      "min": 20,
+      "max": 50
+    },
+    "icon": "icons/items/eelpout.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Glacier",
+    "name": "Electric Catfish",
+    "length_cm": {
+      "min": 30,
+      "max": 100
+    },
+    "icon": "icons/items/electric_catfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Snowy Mountains",
+    "name": "Electric Eel",
+    "length_cm": {
+      "min": 100,
+      "max": 250
+    },
+    "icon": "icons/items/electric_eel.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Fiery Wastes",
+    "name": "Ember Pikelet",
+    "length_cm": {
+      "min": 20,
+      "max": 40
+    },
+    "icon": "icons/items/ember_pikelet.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Volcano",
+    "name": "Ember Puffer",
+    "length_cm": {
+      "min": 18,
+      "max": 30
+    },
+    "icon": "icons/items/ember_puffer.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Fiery Wastes",
+    "name": "Emberjaw Eelpout",
+    "length_cm": {
+      "min": 20,
+      "max": 50
+    },
+    "icon": "icons/items/emberjaw_eelpout.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Ocean",
+    "name": "Escolar",
+    "length_cm": {
+      "min": 60,
+      "max": 180
+    },
+    "icon": "icons/items/escolar.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Swamp",
+    "name": "Fathead Minnow",
+    "length_cm": {
+      "min": 5,
+      "max": 10
+    },
+    "icon": "icons/items/fathead_minnow.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Fiery Wastes",
+    "name": "Fel Darter",
+    "length_cm": {
+      "min": 10,
+      "max": 20
+    },
+    "icon": "icons/items/fel_darter.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Fiery Wastes",
+    "name": "Fireglass Silverside",
+    "length_cm": {
+      "min": 8,
+      "max": 15
+    },
+    "icon": "icons/items/fireglass_silverside.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Fiery Wastes",
+    "name": "Flame Barreleye",
+    "length_cm": {
+      "min": 15,
+      "max": 35
+    },
+    "icon": "icons/items/flame_barreleye.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "River",
+    "name": "Flathead Catfish",
+    "length_cm": {
+      "min": 45,
+      "max": 155
+    },
+    "icon": "icons/items/flathead_catfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Wetlands",
+    "name": "Flier",
+    "length_cm": {
+      "min": 8,
+      "max": 20
+    },
+    "icon": "icons/items/flier.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Cove",
+    "name": "Flounder",
+    "length_cm": {
+      "min": 20,
+      "max": 60
+    },
+    "icon": "icons/items/flounder.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Glacier",
+    "name": "Fourspine Stickleback",
+    "length_cm": {
+      "min": 4,
+      "max": 7
+    },
+    "icon": "icons/items/fourspine_stickleback.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Plains",
+    "name": "Freshwater Drum",
+    "length_cm": {
+      "min": 30,
+      "max": 70
+    },
+    "icon": "icons/items/freshwater_drum.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Glacier",
+    "name": "Frost Herring",
+    "length_cm": {
+      "min": 20,
+      "max": 40
+    },
+    "icon": "icons/items/frost_herring.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Ice Wastes",
+    "name": "Frostbite Char",
+    "length_cm": {
+      "min": 30,
+      "max": 80
+    },
+    "icon": "icons/items/frostbite_char.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Ice Shelf",
+    "name": "Frozen Cod",
+    "length_cm": {
+      "min": 25,
+      "max": 70
+    },
+    "icon": "icons/items/frozen_cod.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Glacier",
+    "name": "Frozen Eel",
+    "length_cm": {
+      "min": 45,
+      "max": 130
+    },
+    "icon": "icons/items/frozen_eel.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Volcano",
+    "name": "Fumarole Wrasse",
+    "length_cm": {
+      "min": 12,
+      "max": 25
+    },
+    "icon": "icons/items/fumarole_wrasse.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Fiery Wastes",
+    "name": "Furnace Loach",
+    "length_cm": {
+      "min": 8,
+      "max": 14
+    },
+    "icon": "icons/items/furnace_loach.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Cliffs",
+    "name": "Garfish",
+    "length_cm": {
+      "min": 50,
+      "max": 95
+    },
+    "icon": "icons/items/garfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Kelp Forest",
+    "name": "Garibaldi",
+    "length_cm": {
+      "min": 20,
+      "max": 38
+    },
+    "icon": "icons/items/garibaldi.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Kelp Forest",
+    "name": "Giant Sea Bass",
+    "length_cm": {
+      "min": 100,
+      "max": 250
+    },
+    "icon": "icons/items/giant_sea_bass.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Archipelago",
+    "name": "Giant Trevally",
+    "length_cm": {
+      "min": 60,
+      "max": 150
+    },
+    "icon": "icons/items/giant_trevally.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Barrens",
+    "name": "Gila Topminnow",
+    "length_cm": {
+      "min": 3,
+      "max": 5
+    },
+    "icon": "icons/items/gila_topminnow.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Marsh",
+    "name": "Gizzard Shad",
+    "length_cm": {
+      "min": 10,
+      "max": 20
+    },
+    "icon": "icons/items/gizzard_shad.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Ice Wastes",
+    "name": "Glacier Needlefish",
+    "length_cm": {
+      "min": 50,
+      "max": 95
+    },
+    "icon": "icons/items/glacier_needlefish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Archipelago",
+    "name": "Goatfish",
+    "length_cm": {
+      "min": 20,
+      "max": 38
+    },
+    "icon": "icons/items/goatfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Snowy Mountains",
+    "name": "Golden Char",
+    "length_cm": {
+      "min": 20,
+      "max": 45
+    },
+    "icon": "icons/items/golden_char.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Wetlands",
+    "name": "Golden Topminnow",
+    "length_cm": {
+      "min": 4,
+      "max": 7
+    },
+    "icon": "icons/items/golden_topminnow.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Archipelago",
+    "name": "Golden Trevally",
+    "length_cm": {
+      "min": 40,
+      "max": 80
+    },
+    "icon": "icons/items/golden_trevally.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Forest",
+    "name": "Golden Trout",
+    "length_cm": {
+      "min": 15,
+      "max": 40
+    },
+    "icon": "icons/items/golden_trout.png"
+  },
+    {
+    "type": "Fish",
+    "biome": "Forest",
+    "name": "Golden Shiner",
+    "length_cm": {
+      "min": 12,
+      "max": 35
+    },
+    "icon": "icons/items/golden_shiner.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Plains",
+    "name": "Goldeye",
+    "length_cm": {
+      "min": 25,
+      "max": 50
+    },
+    "icon": "icons/items/goldeye.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Cove",
+    "name": "Goldsinny Wrasse",
+    "length_cm": {
+      "min": 10,
+      "max": 18
+    },
+    "icon": "icons/items/goldsinny_wrasse.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Hot Springs",
+    "name": "Goodeid",
+    "length_cm": {
+      "min": 6,
+      "max": 10
+    },
+    "icon": "icons/items/goodeid.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Kelp Forest",
+    "name": "Gopher Rockfish",
+    "length_cm": {
+      "min": 20,
+      "max": 45
+    },
+    "icon": "icons/items/gopher_rockfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Wetlands",
+    "name": "Grass Carp",
+    "length_cm": {
+      "min": 40,
+      "max": 120
+    },
+    "icon": "icons/items/grass_carp.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Marsh",
+    "name": "Grass Flounder",
+    "length_cm": {
+      "min": 30,
+      "max": 90
+    },
+    "icon": "icons/items/grass_flounder.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Swamp",
+    "name": "Grass Minnow",
+    "length_cm": {
+      "min": 6,
+      "max": 12
+    },
+    "icon": "icons/items/grass_minnow.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Swamp",
+    "name": "Grass Pickerel",
+    "length_cm": {
+      "min": 20,
+      "max": 33
+    },
+    "icon": "icons/items/grass_pickerel.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Medow",
+    "name": "Grayling",
+    "length_cm": {
+      "min": 25,
+      "max": 60
+    },
+    "icon": "icons/items/grayling.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Marsh",
+    "name": "Green Pilchard",
+    "length_cm": {
+      "min": 12,
+      "max": 25
+    },
+    "icon": "icons/items/green_pilchard.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Snowy Forest",
+    "name": "Green Sturgeon",
+    "length_cm": {
+      "min": 140,
+      "max": 210
+    },
+    "icon": "icons/items/green_sturgeon.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Swamp",
+    "name": "Green Sunfish",
+    "length_cm": {
+      "min": 10,
+      "max": 28
+    },
+    "icon": "icons/items/green_sunfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Frozen Ocean",
+    "name": "Grenadier",
+    "length_cm": {
+      "min": 25,
+      "max": 60
+    },
+    "icon": "icons/items/grenadier.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Hills",
+    "name": "Gudgeon",
+    "length_cm": {
+      "min": 8,
+      "max": 14
+    },
+    "icon": "icons/items/gudgeon.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Desert",
+    "name": "Guppy",
+    "length_cm": {
+      "min": 3,
+      "max": 6
+    },
+    "icon": "icons/items/guppy.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Cove",
+    "name": "Haddock",
+    "length_cm": {
+      "min": 30,
+      "max": 69
+    },
+    "icon": "icons/items/haddock.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Ice Shelf",
+    "name": "Hagfish",
+    "length_cm": {
+      "min": 30,
+      "max": 60
+    },
+    "icon": "icons/items/hagfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Ice Wastes",
+    "name": "Hail Pike",
+    "length_cm": {
+      "min": 45,
+      "max": 90
+    },
+    "icon": "icons/items/hail_pike.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Shallow Ocean",
+    "name": "Halfbeak",
+    "length_cm": {
+      "min": 15,
+      "max": 30
+    },
+    "icon": "icons/items/halfbeak.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Fiery Wastes",
+    "name": "Hellfire Catfish",
+    "length_cm": {
+      "min": 40,
+      "max": 100
+    },
+    "icon": "icons/items/hellfire_catfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Snowy Mountains",
+    "name": "Herring",
+    "length_cm": {
+      "min": 25,
+      "max": 36
+    },
+    "icon": "icons/items/herring.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Hills",
+    "name": "Hill Bullhead",
+    "length_cm": {
+      "min": 8,
+      "max": 15
+    },
+    "icon": "icons/items/hill_bullhead.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Hills",
+    "name": "Hill Perch",
+    "length_cm": {
+      "min": 15,
+      "max": 50
+    },
+    "icon": "icons/items/hill_perch.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Ice Wastes",
+    "name": "Hoarfrost Skate",
+    "length_cm": {
+      "min": 50,
+      "max": 120
+    },
+    "icon": "icons/items/hoarfrost_skate.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Tropical Coast",
+    "name": "Hot Perch",
+    "length_cm": {
+      "min": 20,
+      "max": 45
+    },
+    "icon": "icons/items/hot_perch.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Tropical Coast",
+    "name": "Houndfish",
+    "length_cm": {
+      "min": 80,
+      "max": 150
+    },
+    "icon": "icons/items/houndfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Medow",
+    "name": "Humpback Chub",
+    "length_cm": {
+      "min": 25,
+      "max": 40
+    },
+    "icon": "icons/items/humpback_chub.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Snowy Mountains",
+    "name": "Ice Catfish",
+    "length_cm": {
+      "min": 40,
+      "max": 150
+    },
+    "icon": "icons/items/ice_catfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Frozen Ocean",
+    "name": "Ice Halibut",
+    "length_cm": {
+      "min": 60,
+      "max": 120
+    },
+    "icon": "icons/items/ice_halibut.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Ice Wastes",
+    "name": "Icebreaker Wolffish",
+    "length_cm": {
+      "min": 60,
+      "max": 120
+    },
+    "icon": "icons/items/icebreaker_wolffish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Ice Shelf",
+    "name": "Icefish",
+    "length_cm": {
+      "min": 20,
+      "max": 70
+    },
+    "icon": "icons/items/icefish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Ice Wastes",
+    "name": "Iceglass Smelt",
+    "length_cm": {
+      "min": 12,
+      "max": 25
+    },
+    "icon": "icons/items/iceglass_smelt.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Medow",
+    "name": "Ide",
+    "length_cm": {
+      "min": 25,
+      "max": 60
+    },
+    "icon": "icons/items/ide.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Volcano",
+    "name": "Ignis Trevally",
+    "length_cm": {
+      "min": 40,
+      "max": 80
+    },
+    "icon": "icons/items/ignis_trevally.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Volcano",
+    "name": "Inferno Barracuda",
+    "length_cm": {
+      "min": 60,
+      "max": 120
+    },
+    "icon": "icons/items/inferno_barracuda.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Archipelago",
+    "name": "Island Barracuda",
+    "length_cm": {
+      "min": 60,
+      "max": 200
+    },
+    "icon": "icons/items/island_barracuda.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Archipelago",
+    "name": "Jack Crevalle",
+    "length_cm": {
+      "min": 50,
+      "max": 120
+    },
+    "icon": "icons/items/jack_crevalle.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Hot Springs",
+    "name": "Jewel Cichlid",
+    "length_cm": {
+      "min": 10,
+      "max": 15
+    },
+    "icon": "icons/items/jewel_cichlid.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Kelp Forest",
+    "name": "Kelp Greenling",
+    "length_cm": {
+      "min": 30,
+      "max": 60
+    },
+    "icon": "icons/items/kelp_greenling.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Swamp",
+    "name": "Killifish",
+    "length_cm": {
+      "min": 7,
+      "max": 15
+    },
+    "icon": "icons/items/killifish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Desert",
+    "name": "Kissing Gourami",
+    "length_cm": {
+      "min": 15,
+      "max": 30
+    },
+    "icon": "icons/items/kissing_gourami.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Savannah",
+    "name": "Knife Fish",
+    "length_cm": {
+      "min": 20,
+      "max": 40
+    },
+    "icon": "icons/items/knife_fish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Beach",
+    "name": "Ladyfish",
+    "length_cm": {
+      "min": 30,
+      "max": 80
+    },
+    "icon": "icons/items/ladyfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Forest",
+    "name": "Lake Chub",
+    "length_cm": {
+      "min": 8,
+      "max": 20
+    },
+    "icon": "icons/items/lake_chub.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Snowy Forest",
+    "name": "Lake Cisco",
+    "length_cm": {
+      "min": 20,
+      "max": 40
+    },
+    "icon": "icons/items/lake_cisco.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Mountains",
+    "name": "Lake Herring",
+    "length_cm": {
+      "min": 20,
+      "max": 40
+    },
+    "icon": "icons/items/lake_herring.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Mountains",
+    "name": "Lake Sturgeon",
+    "length_cm": {
+      "min": 100,
+      "max": 180
+    },
+    "icon": "icons/items/lake_sturgeon.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Forest",
+    "name": "Lake Trout",
+    "length_cm": {
+      "min": 40,
+      "max": 120
+    },
+    "icon": "icons/items/lake_trout.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Forest",
+    "name": "Lake Whitefish",
+    "length_cm": {
+      "min": 30,
+      "max": 60
+    },
+    "icon": "icons/items/lake_whitefish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Tropical Coast",
+    "name": "Lane Snapper",
+    "length_cm": {
+      "min": 20,
+      "max": 60
+    },
+    "icon": "icons/items/lane_snapper.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Ice Wastes",
+    "name": "Lanternfish",
+    "length_cm": {
+      "min": 5,
+      "max": 15
+    },
+    "icon": "icons/items/lanternfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Plains",
+    "name": "Largemouth Bass",
+    "length_cm": {
+      "min": 25,
+      "max": 75
+    },
+    "icon": "icons/items/largemouth_bass.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Volcano",
+    "name": "Lavajaw Moray",
+    "length_cm": {
+      "min": 45,
+      "max": 100
+    },
+    "icon": "icons/items/lavajaw_moray.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Snowy Forest",
+    "name": "Lenok",
+    "length_cm": {
+      "min": 35,
+      "max": 70
+    },
+    "icon": "icons/items/lenok.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Snowy Mountains",
+    "name": "Lesser Pike",
+    "length_cm": {
+      "min": 45,
+      "max": 120
+    },
+    "icon": "icons/items/lesser_pike.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Cove",
+    "name": "Lesser Sandeel",
+    "length_cm": {
+      "min": 10,
+      "max": 20
+    },
+    "icon": "icons/items/lesser_sandeel.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Cliffs",
+    "name": "Ling",
+    "length_cm": {
+      "min": 50,
+      "max": 180
+    },
+    "icon": "icons/items/ling.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Kelp Forest",
+    "name": "Lingcod",
+    "length_cm": {
+      "min": 60,
+      "max": 130
+    },
+    "icon": "icons/items/lingcod.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Shallow Ocean",
+    "name": "Little Tunny",
+    "length_cm": {
+      "min": 45,
+      "max": 120
+    },
+    "icon": "icons/items/little_tunny.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Barrens",
+    "name": "Loach Minnow",
+    "length_cm": {
+      "min": 5,
+      "max": 7
+    },
+    "icon": "icons/items/loach_minnow.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Wetlands",
+    "name": "Longear Sunfish",
+    "length_cm": {
+      "min": 10,
+      "max": 18
+    },
+    "icon": "icons/items/longear_sunfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Barrens",
+    "name": "Longfin Dace",
+    "length_cm": {
+      "min": 6,
+      "max": 12
+    },
+    "icon": "icons/items/longfin_dace.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Savannah",
+    "name": "Longfin Tetra",
+    "length_cm": {
+      "min": 8,
+      "max": 12
+    },
+    "icon": "icons/items/longfin_tetra.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Forest",
+    "name": "Longnose Dace",
+    "length_cm": {
+      "min": 6,
+      "max": 11
+    },
+    "icon": "icons/items/longnose_dace.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "River",
+    "name": "Longnose Gar",
+    "length_cm": {
+      "min": 60,
+      "max": 180
+    },
+    "icon": "icons/items/longnose_gar.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Reef",
+    "name": "Longnose Hawkfish",
+    "length_cm": {
+      "min": 9,
+      "max": 12
+    },
+    "icon": "icons/items/longnose_hawkfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Desert",
+    "name": "Longnose Minnow",
+    "length_cm": {
+      "min": 6,
+      "max": 12
+    },
+    "icon": "icons/items/longnose_minnow.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Hills",
+    "name": "Longnose Sucker",
+    "length_cm": {
+      "min": 30,
+      "max": 60
+    },
+    "icon": "icons/items/longnose_sucker.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Shallow Ocean",
+    "name": "Lookdown",
+    "length_cm": {
+      "min": 20,
+      "max": 48
+    },
+    "icon": "icons/items/lookdown.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Frozen Ocean",
+    "name": "Lumpfish",
+    "length_cm": {
+      "min": 20,
+      "max": 40
+    },
+    "icon": "icons/items/lumpfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Cove",
+    "name": "Mackerel",
+    "length_cm": {
+      "min": 20,
+      "max": 45
+    },
+    "icon": "icons/items/mackerel.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Ice Shelf",
+    "name": "Mackerel Icefish",
+    "length_cm": {
+      "min": 25,
+      "max": 55
+    },
+    "icon": "icons/items/mackerel_icefish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Volcano",
+    "name": "Magma Guppy",
+    "length_cm": {
+      "min": 6,
+      "max": 12
+    },
+    "icon": "icons/items/magma_guppy.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Ocean",
+    "name": "Mahi-Mahi",
+    "length_cm": {
+      "min": 60,
+      "max": 140
+    },
+    "icon": "icons/items/mahi_mahi.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Archipelago",
+    "name": "Mangrove Jack",
+    "length_cm": {
+      "min": 40,
+      "max": 80
+    },
+    "icon": "icons/items/mangrove_jack.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Archipelago",
+    "name": "Mangrove Snapper",
+    "length_cm": {
+      "min": 25,
+      "max": 60
+    },
+    "icon": "icons/items/mangrove_snapper.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Marsh",
+    "name": "Marsh Anchovy",
+    "length_cm": {
+      "min": 8,
+      "max": 15
+    },
+    "icon": "icons/items/marsh_anchovy.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Marsh",
+    "name": "Marsh Drum",
+    "length_cm": {
+      "min": 25,
+      "max": 60
+    },
+    "icon": "icons/items/marsh_drum.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Marsh",
+    "name": "Marsh Sandeel",
+    "length_cm": {
+      "min": 10,
+      "max": 20
+    },
+    "icon": "icons/items/marsh_sandeel.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Medow",
+    "name": "Medow Pike",
+    "length_cm": {
+      "min": 45,
+      "max": 120
+    },
+    "icon": "icons/items/medow_pike.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Marsh",
+    "name": "Menhaden",
+    "length_cm": {
+      "min": 10,
+      "max": 20
+    },
+    "icon": "icons/items/menhaden.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Hot Springs",
+    "name": "Mexican Tetra",
+    "length_cm": {
+      "min": 6,
+      "max": 12
+    },
+    "icon": "icons/items/mexican_tetra.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Ice Wastes",
+    "name": "Midnight Cod",
+    "length_cm": {
+      "min": 30,
+      "max": 80
+    },
+    "icon": "icons/items/midnight_cod.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Hills",
+    "name": "Minnow",
+    "length_cm": {
+      "min": 6,
+      "max": 12
+    },
+    "icon": "icons/items/minnow.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Swamp",
+    "name": "Moapa Dace",
+    "length_cm": {
+      "min": 6,
+      "max": 12
+    },
+    "icon": "icons/items/moapa_dace.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Hot Springs",
+    "name": "Molly",
+    "length_cm": {
+      "min": 5,
+      "max": 12
+    },
+    "icon": "icons/items/molly.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Fiery Wastes",
+    "name": "Molten Minnow",
+    "length_cm": {
+      "min": 6,
+      "max": 12
+    },
+    "icon": "icons/items/molten_minnow.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "River",
+    "name": "Mooneye",
+    "length_cm": {
+      "min": 25,
+      "max": 45
+    },
+    "icon": "icons/items/mooneye.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Frozen Ocean",
+    "name": "Moray",
+    "length_cm": {
+      "min": 40,
+      "max": 100
+    },
+    "icon": "icons/items/moray.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Reef",
+    "name": "Moray Eel (Snowflake)",
+    "length_cm": {
+      "min": 40,
+      "max": 100
+    },
+    "icon": "icons/items/moray_eel_snowflake.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Oasis",
+    "name": "Mosquitofish",
+    "length_cm": {
+      "min": 3,
+      "max": 7
+    },
+    "icon": "icons/items/mosquitofish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Swamp",
+    "name": "Moss Chub",
+    "length_cm": {
+      "min": 20,
+      "max": 60
+    },
+    "icon": "icons/items/moss_chub.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Forest",
+    "name": "Mottled Sculpin",
+    "length_cm": {
+      "min": 5,
+      "max": 13
+    },
+    "icon": "icons/items/mottled_sculpin.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Mountains",
+    "name": "Mountain Eel",
+    "length_cm": {
+      "min": 40,
+      "max": 120
+    },
+    "icon": "icons/items/mountain_eel.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Forest",
+    "name": "Mountain Sucker",
+    "length_cm": {
+      "min": 20,
+      "max": 40
+    },
+    "icon": "icons/items/mountain_sucker.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Medow",
+    "name": "Mountain Whitefish",
+    "length_cm": {
+      "min": 25,
+      "max": 55
+    },
+    "icon": "icons/items/mountain_whitefish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Marsh",
+    "name": "Mummichog",
+    "length_cm": {
+      "min": 7,
+      "max": 15
+    },
+    "icon": "icons/items/mummichog.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "River",
+    "name": "Muskellunge",
+    "length_cm": {
+      "min": 70,
+      "max": 150
+    },
+    "icon": "icons/items/muskellunge.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Tropical Coast",
+    "name": "Mutton Snapper",
+    "length_cm": {
+      "min": 40,
+      "max": 90
+    },
+    "icon": "icons/items/mutton_snapper.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Hills",
+    "name": "Nase",
+    "length_cm": {
+      "min": 20,
+      "max": 60
+    },
+    "icon": "icons/items/nase.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Tropical Coast",
+    "name": "Needlefish",
+    "length_cm": {
+      "min": 50,
+      "max": 95
+    },
+    "icon": "icons/items/needlefish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Glacier",
+    "name": "Ninespine Stickleback",
+    "length_cm": {
+      "min": 4,
+      "max": 7
+    },
+    "icon": "icons/items/ninespine_stickleback.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Beach",
+    "name": "Northern Kingfish",
+    "length_cm": {
+      "min": 20,
+      "max": 45
+    },
+    "icon": "icons/items/northern_kingfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Plains",
+    "name": "Northern Pike",
+    "length_cm": {
+      "min": 45,
+      "max": 120
+    },
+    "icon": "icons/items/northern_pike.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Frozen Ocean",
+    "name": "Northern Wolffish",
+    "length_cm": {
+      "min": 60,
+      "max": 150
+    },
+    "icon": "icons/items/northern_wolffish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Oasis",
+    "name": "Oasis Killifish",
+    "length_cm": {
+      "min": 4,
+      "max": 7
+    },
+    "icon": "icons/items/oasis_killifish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Volcano",
+    "name": "Obsidian Darter",
+    "length_cm": {
+      "min": 10,
+      "max": 18
+    },
+    "icon": "icons/items/obsidian_darter.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Shallow Ocean",
+    "name": "Ocean Bonito",
+    "length_cm": {
+      "min": 40,
+      "max": 90
+    },
+    "icon": "icons/items/ocean_bonito.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Shallow Ocean",
+    "name": "Ocean Needlefish",
+    "length_cm": {
+      "min": 50,
+      "max": 95
+    },
+    "icon": "icons/items/ocean_needlefish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Ocean",
+    "name": "Oceanic Whitetip",
+    "length_cm": {
+      "min": 60,
+      "max": 150
+    },
+    "icon": "icons/items/oceanic_whitetip.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Kelp Forest",
+    "name": "Olive Rockfish",
+    "length_cm": {
+      "min": 30,
+      "max": 60
+    },
+    "icon": "icons/items/olive_rockfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Ocean",
+    "name": "Opah",
+    "length_cm": {
+      "min": 90,
+      "max": 200
+    },
+    "icon": "icons/items/opah.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Kelp Forest",
+    "name": "Opaleye",
+    "length_cm": {
+      "min": 20,
+      "max": 65
+    },
+    "icon": "icons/items/opaleye.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Rainforest",
+    "name": "Oscar",
+    "length_cm": {
+      "min": 20,
+      "max": 45
+    },
+    "icon": "icons/items/oscar.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Shallow Ocean",
+    "name": "Pacific Mackerel",
+    "length_cm": {
+      "min": 20,
+      "max": 64
+    },
+    "icon": "icons/items/pacific_mackerel.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Ice Wastes",
+    "name": "Packice Grenadier",
+    "length_cm": {
+      "min": 25,
+      "max": 60
+    },
+    "icon": "icons/items/packice_grenadier.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Rainforest",
+    "name": "Pacu",
+    "length_cm": {
+      "min": 30,
+      "max": 90
+    },
+    "icon": "icons/items/pacu.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Frozen Ocean",
+    "name": "Paiute Sculpin",
+    "length_cm": {
+      "min": 6,
+      "max": 12
+    },
+    "icon": "icons/items/paiute_sculpin.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Reef",
+    "name": "Parrotfish",
+    "length_cm": {
+      "min": 20,
+      "max": 60
+    },
+    "icon": "icons/items/parrotfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Rainforest",
+    "name": "Payara",
+    "length_cm": {
+      "min": 40,
+      "max": 100
+    },
+    "icon": "icons/items/payara.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "River",
+    "name": "Peacock Bass",
+    "length_cm": {
+      "min": 40,
+      "max": 100
+    },
+    "icon": "icons/items/peacock_bass.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Oasis",
+    "name": "Pearl Cichlid",
+    "length_cm": {
+      "min": 20,
+      "max": 30
+    },
+    "icon": "icons/items/pearl_cichlid.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Forest",
+    "name": "Pearl Dace",
+    "length_cm": {
+      "min": 7,
+      "max": 15
+    },
+    "icon": "icons/items/pearl_dace.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Snowy Forest",
+    "name": "Peled",
+    "length_cm": {
+      "min": 30,
+      "max": 55
+    },
+    "icon": "icons/items/peled.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Medow",
+    "name": "Perch",
+    "length_cm": {
+      "min": 15,
+      "max": 50
+    },
+    "icon": "icons/items/perch.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Ice Wastes",
+    "name": "Permafrost Cisco",
+    "length_cm": {
+      "min": 20,
+      "max": 35
+    },
+    "icon": "icons/items/permafrost_cisco.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Archipelago",
+    "name": "Permit",
+    "length_cm": {
+      "min": 40,
+      "max": 100
+    },
+    "icon": "icons/items/permit.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Reef",
+    "name": "Picasso Triggerfish",
+    "length_cm": {
+      "min": 20,
+      "max": 30
+    },
+    "icon": "icons/items/picasso_triggerfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Savannah",
+    "name": "Pike Characin",
+    "length_cm": {
+      "min": 20,
+      "max": 60
+    },
+    "icon": "icons/items/pike_characin.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Snowy Forest",
+    "name": "Pink Salmon",
+    "length_cm": {
+      "min": 45,
+      "max": 68
+    },
+    "icon": "icons/items/pink_salmon.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Rainforest",
+    "name": "Pira\u00edba",
+    "length_cm": {
+      "min": 100,
+      "max": 300
+    },
+    "icon": "icons/items/pira_ba.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Wetlands",
+    "name": "Pirate Perch",
+    "length_cm": {
+      "min": 10,
+      "max": 14
+    },
+    "icon": "icons/items/pirate_perch.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Cove",
+    "name": "Plaice",
+    "length_cm": {
+      "min": 25,
+      "max": 60
+    },
+    "icon": "icons/items/plaice.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Desert",
+    "name": "Platy",
+    "length_cm": {
+      "min": 4,
+      "max": 7
+    },
+    "icon": "icons/items/platy.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Ice Wastes",
+    "name": "Polar Lanternfish",
+    "length_cm": {
+      "min": 5,
+      "max": 15
+    },
+    "icon": "icons/items/polar_lanternfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Frozen Ocean",
+    "name": "Polar Lumpfish",
+    "length_cm": {
+      "min": 20,
+      "max": 40
+    },
+    "icon": "icons/items/polar_lumpfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Cove",
+    "name": "Pollack",
+    "length_cm": {
+      "min": 30,
+      "max": 105
+    },
+    "icon": "icons/items/pollack.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Beach",
+    "name": "Pompano",
+    "length_cm": {
+      "min": 20,
+      "max": 45
+    },
+    "icon": "icons/items/pompano.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Desert",
+    "name": "Poolfish",
+    "length_cm": {
+      "min": 5,
+      "max": 9
+    },
+    "icon": "icons/items/poolfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Mountains",
+    "name": "Prarie Sculpin",
+    "length_cm": {
+      "min": 6,
+      "max": 12
+    },
+    "icon": "icons/items/prarie_sculpin.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Medow",
+    "name": "Prussian Carp",
+    "length_cm": {
+      "min": 20,
+      "max": 50
+    },
+    "icon": "icons/items/prussian_carp.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Plains",
+    "name": "Pumpkinseed",
+    "length_cm": {
+      "min": 10,
+      "max": 20
+    },
+    "icon": "icons/items/pumpkinseed.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Mountains",
+    "name": "Pygmy Whitefish",
+    "length_cm": {
+      "min": 12,
+      "max": 25
+    },
+    "icon": "icons/items/pygmy_whitefish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Volcano",
+    "name": "Pyrofin Trout",
+    "length_cm": {
+      "min": 25,
+      "max": 50
+    },
+    "icon": "icons/items/pyrofin_trout.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Archipelago",
+    "name": "Queenfish",
+    "length_cm": {
+      "min": 40,
+      "max": 80
+    },
+    "icon": "icons/items/queenfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "River",
+    "name": "Quillback",
+    "length_cm": {
+      "min": 25,
+      "max": 60
+    },
+    "icon": "icons/items/quillback.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Mountains",
+    "name": "Rainbow Smelt",
+    "length_cm": {
+      "min": 12,
+      "max": 35
+    },
+    "icon": "icons/items/rainbow_smelt.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Medow",
+    "name": "Rainbow Trout",
+    "length_cm": {
+      "min": 25,
+      "max": 90
+    },
+    "icon": "icons/items/rainbow_trout.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Marsh",
+    "name": "Rainwater Killifish",
+    "length_cm": {
+      "min": 4,
+      "max": 7
+    },
+    "icon": "icons/items/rainwater_killifish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Barrens",
+    "name": "Razorback Sucker",
+    "length_cm": {
+      "min": 40,
+      "max": 100
+    },
+    "icon": "icons/items/razorback_sucker.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Ice Shelf",
+    "name": "Red Drum",
+    "length_cm": {
+      "min": 40,
+      "max": 100
+    },
+    "icon": "icons/items/red_drum.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Barrens",
+    "name": "Red Riverfish",
+    "length_cm": {
+      "min": 5,
+      "max": 9
+    },
+    "icon": "icons/items/red_riverfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Rainforest",
+    "name": "Red-bellied Piranha",
+    "length_cm": {
+      "min": 20,
+      "max": 35
+    },
+    "icon": "icons/items/red_bellied_piranha.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Oasis",
+    "name": "Redbelly Tilapia",
+    "length_cm": {
+      "min": 15,
+      "max": 45
+    },
+    "icon": "icons/items/redbelly_tilapia.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Savannah",
+    "name": "Redbreast Tilapia",
+    "length_cm": {
+      "min": 15,
+      "max": 45
+    },
+    "icon": "icons/items/redbreast_tilapia.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Wetlands",
+    "name": "Redear Sunfish",
+    "length_cm": {
+      "min": 15,
+      "max": 45
+    },
+    "icon": "icons/items/redear_sunfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Swamp",
+    "name": "Redfin Pickerel",
+    "length_cm": {
+      "min": 20,
+      "max": 35
+    },
+    "icon": "icons/items/redfin_pickerel.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Savannah",
+    "name": "Rednose Labeo",
+    "length_cm": {
+      "min": 20,
+      "max": 40
+    },
+    "icon": "icons/items/rednose_labeo.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Swamp",
+    "name": "Redtail Catfish",
+    "length_cm": {
+      "min": 60,
+      "max": 135
+    },
+    "icon": "icons/items/redtail_catfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Rainforest",
+    "name": "Redtail Pacu",
+    "length_cm": {
+      "min": 30,
+      "max": 90
+    },
+    "icon": "icons/items/redtail_pacu.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Beach",
+    "name": "Redtail Surfperch",
+    "length_cm": {
+      "min": 20,
+      "max": 45
+    },
+    "icon": "icons/items/redtail_surfperch.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Hot Springs",
+    "name": "Ricefish",
+    "length_cm": {
+      "min": 3,
+      "max": 5
+    },
+    "icon": "icons/items/ricefish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Volcano",
+    "name": "Rift Grouper",
+    "length_cm": {
+      "min": 25,
+      "max": 70
+    },
+    "icon": "icons/items/rift_grouper.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Ice Wastes",
+    "name": "Rime Pikelet",
+    "length_cm": {
+      "min": 20,
+      "max": 40
+    },
+    "icon": "icons/items/rime_pikelet.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "River",
+    "name": "River Bream",
+    "length_cm": {
+      "min": 25,
+      "max": 75
+    },
+    "icon": "icons/items/river_bream.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Forest",
+    "name": "River Redhorse",
+    "length_cm": {
+      "min": 40,
+      "max": 80
+    },
+    "icon": "icons/items/river_redhorse.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Medow",
+    "name": "Roach",
+    "length_cm": {
+      "min": 15,
+      "max": 45
+    },
+    "icon": "icons/items/roach.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Mountains",
+    "name": "Rock Bass",
+    "length_cm": {
+      "min": 15,
+      "max": 35
+    },
+    "icon": "icons/items/rock_bass.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Shallow Ocean",
+    "name": "Rock Goby",
+    "length_cm": {
+      "min": 6,
+      "max": 12
+    },
+    "icon": "icons/items/rock_goby.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Cliffs",
+    "name": "Rock Pollack",
+    "length_cm": {
+      "min": 30,
+      "max": 105
+    },
+    "icon": "icons/items/rock_pollack.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Ice Shelf",
+    "name": "Rockcod",
+    "length_cm": {
+      "min": 20,
+      "max": 40
+    },
+    "icon": "icons/items/rockcod.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Kelp Forest",
+    "name": "Rockfish",
+    "length_cm": {
+      "min": 30,
+      "max": 45
+    },
+    "icon": "icons/items/rockfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Cove",
+    "name": "Rockpool Blenny",
+    "length_cm": {
+      "min": 6,
+      "max": 12
+    },
+    "icon": "icons/items/rockpool_blenny.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Frozen Ocean",
+    "name": "Ross Sea Skate",
+    "length_cm": {
+      "min": 50,
+      "max": 150
+    },
+    "icon": "icons/items/ross_sea_skate.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Swamp",
+    "name": "Round Whitefish",
+    "length_cm": {
+      "min": 20,
+      "max": 45
+    },
+    "icon": "icons/items/round_whitefish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Barrens",
+    "name": "Roundtail Chub",
+    "length_cm": {
+      "min": 25,
+      "max": 60
+    },
+    "icon": "icons/items/roundtail_chub.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Plains",
+    "name": "Rudd",
+    "length_cm": {
+      "min": 15,
+      "max": 45
+    },
+    "icon": "icons/items/rudd.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Medow",
+    "name": "Ruffe",
+    "length_cm": {
+      "min": 10,
+      "max": 20
+    },
+    "icon": "icons/items/ruffe.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Cliffs",
+    "name": "Saddle Wrasse",
+    "length_cm": {
+      "min": 15,
+      "max": 30
+    },
+    "icon": "icons/items/saddle_wrasse.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Desert",
+    "name": "Sailfin Molly",
+    "length_cm": {
+      "min": 6,
+      "max": 15
+    },
+    "icon": "icons/items/sailfin_molly.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Ocean",
+    "name": "Sailfish",
+    "length_cm": {
+      "min": 120,
+      "max": 300
+    },
+    "icon": "icons/items/sailfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Cliffs",
+    "name": "Saithe",
+    "length_cm": {
+      "min": 40,
+      "max": 120
+    },
+    "icon": "icons/items/saithe.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Snowy Forest",
+    "name": "Salmon",
+    "length_cm": {
+      "min": 60,
+      "max": 120
+    },
+    "icon": "icons/items/salmon.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Marsh",
+    "name": "Sand Goby",
+    "length_cm": {
+      "min": 4,
+      "max": 8
+    },
+    "icon": "icons/items/sand_goby.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Beach",
+    "name": "Sand Mackerel",
+    "length_cm": {
+      "min": 30,
+      "max": 75
+    },
+    "icon": "icons/items/sand_mackerel.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Beach",
+    "name": "Sand Permit",
+    "length_cm": {
+      "min": 25,
+      "max": 60
+    },
+    "icon": "icons/items/sand_permit.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Shallow Ocean",
+    "name": "Sardine",
+    "length_cm": {
+      "min": 12,
+      "max": 25
+    },
+    "icon": "icons/items/sardine.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "River",
+    "name": "Sauger",
+    "length_cm": {
+      "min": 25,
+      "max": 50
+    },
+    "icon": "icons/items/sauger.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Savannah",
+    "name": "Savannah Perch",
+    "length_cm": {
+      "min": 40,
+      "max": 200
+    },
+    "icon": "icons/items/savannah_perch.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Shallow Ocean",
+    "name": "Scad",
+    "length_cm": {
+      "min": 20,
+      "max": 45
+    },
+    "icon": "icons/items/scad.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Fiery Wastes",
+    "name": "Scorch Snapper",
+    "length_cm": {
+      "min": 25,
+      "max": 60
+    },
+    "icon": "icons/items/scorch_snapper.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Volcano",
+    "name": "Scoria Trigger",
+    "length_cm": {
+      "min": 20,
+      "max": 45
+    },
+    "icon": "icons/items/scoria_trigger.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Cliffs",
+    "name": "Scorpionfish",
+    "length_cm": {
+      "min": 12,
+      "max": 25
+    },
+    "icon": "icons/items/scorpionfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Snowy Forest",
+    "name": "Sculpin",
+    "length_cm": {
+      "min": 5,
+      "max": 12
+    },
+    "icon": "icons/items/sculpin.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Cliffs",
+    "name": "Sea Bass",
+    "length_cm": {
+      "min": 30,
+      "max": 100
+    },
+    "icon": "icons/items/sea_bass.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Frozen Ocean",
+    "name": "Sea Raven",
+    "length_cm": {
+      "min": 25,
+      "max": 50
+    },
+    "icon": "icons/items/sea_raven.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Kelp Forest",
+    "name": "Seabass",
+    "length_cm": {
+      "min": 60,
+      "max": 120
+    },
+    "icon": "icons/items/seabass.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Fiery Wastes",
+    "name": "Searing Gourami",
+    "length_cm": {
+      "min": 15,
+      "max": 30
+    },
+    "icon": "icons/items/searing_gourami.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Cliffs",
+    "name": "Shanny",
+    "length_cm": {
+      "min": 8,
+      "max": 15
+    },
+    "icon": "icons/items/shanny.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Savannah",
+    "name": "Sharptooth Catfish",
+    "length_cm": {
+      "min": 40,
+      "max": 150
+    },
+    "icon": "icons/items/sharptooth_catfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Glacier",
+    "name": "Sheefish",
+    "length_cm": {
+      "min": 50,
+      "max": 130
+    },
+    "icon": "icons/items/sheefish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Barrens",
+    "name": "Sheepshead Minnow",
+    "length_cm": {
+      "min": 5,
+      "max": 9
+    },
+    "icon": "icons/items/sheepshead_minnow.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Tropical Coast",
+    "name": "Sheepshead Porgy",
+    "length_cm": {
+      "min": 20,
+      "max": 45
+    },
+    "icon": "icons/items/sheepshead_porgy.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Ocean",
+    "name": "Shortfin Mako",
+    "length_cm": {
+      "min": 120,
+      "max": 300
+    },
+    "icon": "icons/items/shortfin_mako.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Swamp",
+    "name": "Shorthead Redhorse",
+    "length_cm": {
+      "min": 35,
+      "max": 60
+    },
+    "icon": "icons/items/shorthead_redhorse.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Snowy Mountains",
+    "name": "Shorthead Sculpin",
+    "length_cm": {
+      "min": 6,
+      "max": 12
+    },
+    "icon": "icons/items/shorthead_sculpin.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "River",
+    "name": "Shortnose Gar",
+    "length_cm": {
+      "min": 50,
+      "max": 85
+    },
+    "icon": "icons/items/shortnose_gar.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Rainforest",
+    "name": "Shovelnose Catfish",
+    "length_cm": {
+      "min": 60,
+      "max": 120
+    },
+    "icon": "icons/items/shovelnose_catfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "River",
+    "name": "Shovelnose Sturgeon",
+    "length_cm": {
+      "min": 60,
+      "max": 110
+    },
+    "icon": "icons/items/shovelnose_sturgeon.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Snowy Forest",
+    "name": "Siberian Grayling",
+    "length_cm": {
+      "min": 25,
+      "max": 60
+    },
+    "icon": "icons/items/siberian_grayling.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Rainforest",
+    "name": "Silver Arowana",
+    "length_cm": {
+      "min": 60,
+      "max": 120
+    },
+    "icon": "icons/items/silver_arowana.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Mountains",
+    "name": "Silver Bream",
+    "length_cm": {
+      "min": 15,
+      "max": 35
+    },
+    "icon": "icons/items/silver_bream.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Ice Shelf",
+    "name": "Silverfish",
+    "length_cm": {
+      "min": 10,
+      "max": 25
+    },
+    "icon": "icons/items/silverfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Marsh",
+    "name": "Silverside",
+    "length_cm": {
+      "min": 8,
+      "max": 15
+    },
+    "icon": "icons/items/silverside.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Ocean",
+    "name": "Skipjack Tuna",
+    "length_cm": {
+      "min": 40,
+      "max": 110
+    },
+    "icon": "icons/items/skipjack_tuna.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Forest",
+    "name": "Slimy Sculpin",
+    "length_cm": {
+      "min": 5,
+      "max": 12
+    },
+    "icon": "icons/items/slimy_sculpin.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Plains",
+    "name": "Smallmouth Bass",
+    "length_cm": {
+      "min": 20,
+      "max": 60
+    },
+    "icon": "icons/items/smallmouth_bass.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "River",
+    "name": "Smallmouth Buffalo",
+    "length_cm": {
+      "min": 40,
+      "max": 80
+    },
+    "icon": "icons/items/smallmouth_buffalo.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Ice Shelf",
+    "name": "Smelt",
+    "length_cm": {
+      "min": 12,
+      "max": 25
+    },
+    "icon": "icons/items/smelt.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Fiery Wastes",
+    "name": "Smolder Shad",
+    "length_cm": {
+      "min": 25,
+      "max": 45
+    },
+    "icon": "icons/items/smolder_shad.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Swamp",
+    "name": "Snail Bullhead",
+    "length_cm": {
+      "min": 12,
+      "max": 25
+    },
+    "icon": "icons/items/snail_bullhead.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Frozen Ocean",
+    "name": "Snailfish",
+    "length_cm": {
+      "min": 10,
+      "max": 25
+    },
+    "icon": "icons/items/snailfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Archipelago",
+    "name": "Snook",
+    "length_cm": {
+      "min": 40,
+      "max": 120
+    },
+    "icon": "icons/items/snook.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Snowy Forest",
+    "name": "Snow Herring",
+    "length_cm": {
+      "min": 20,
+      "max": 36
+    },
+    "icon": "icons/items/snow_herring.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Ice Wastes",
+    "name": "Snowdrift Flounder",
+    "length_cm": {
+      "min": 30,
+      "max": 50
+    },
+    "icon": "icons/items/snowdrift_flounder.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Snowy Forest",
+    "name": "Sockeye Salmon",
+    "length_cm": {
+      "min": 45,
+      "max": 84
+    },
+    "icon": "icons/items/sockeye_salmon.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Reef",
+    "name": "Soldierfish",
+    "length_cm": {
+      "min": 15,
+      "max": 25
+    },
+    "icon": "icons/items/soldierfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Barrens",
+    "name": "Sonora Sucker",
+    "length_cm": {
+      "min": 25,
+      "max": 60
+    },
+    "icon": "icons/items/sonora_sucker.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Hot Springs",
+    "name": "Southern Platyfish",
+    "length_cm": {
+      "min": 4,
+      "max": 7
+    },
+    "icon": "icons/items/southern_platyfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Barrens",
+    "name": "Speckled Dace",
+    "length_cm": {
+      "min": 6,
+      "max": 18
+    },
+    "icon": "icons/items/speckled_dace.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Barrens",
+    "name": "Spikedace",
+    "length_cm": {
+      "min": 6,
+      "max": 9
+    },
+    "icon": "icons/items/spikedace.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Hills",
+    "name": "Spined Loach",
+    "length_cm": {
+      "min": 8,
+      "max": 12
+    },
+    "icon": "icons/items/spined_loach.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Beach",
+    "name": "Spotfin Croaker",
+    "length_cm": {
+      "min": 25,
+      "max": 55
+    },
+    "icon": "icons/items/spotfin_croaker.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Medow",
+    "name": "Spotted Bass",
+    "length_cm": {
+      "min": 20,
+      "max": 55
+    },
+    "icon": "icons/items/spotted_bass.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Wetlands",
+    "name": "Spotted Gar",
+    "length_cm": {
+      "min": 45,
+      "max": 90
+    },
+    "icon": "icons/items/spotted_gar.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Marsh",
+    "name": "Spotted Seatrout",
+    "length_cm": {
+      "min": 20,
+      "max": 40
+    },
+    "icon": "icons/items/spotted_seatrout.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Wetlands",
+    "name": "Spotted Sunfish",
+    "length_cm": {
+      "min": 10,
+      "max": 18
+    },
+    "icon": "icons/items/spotted_sunfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Hot Springs",
+    "name": "Springfish",
+    "length_cm": {
+      "min": 5,
+      "max": 8
+    },
+    "icon": "icons/items/springfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Reef",
+    "name": "Squirrelfish",
+    "length_cm": {
+      "min": 15,
+      "max": 25
+    },
+    "icon": "icons/items/squirrelfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Hot Springs",
+    "name": "Steamfish",
+    "length_cm": {
+      "min": 4,
+      "max": 7
+    },
+    "icon": "icons/items/steamfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Hills",
+    "name": "Stone Loach",
+    "length_cm": {
+      "min": 8,
+      "max": 14
+    },
+    "icon": "icons/items/stone_loach.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Reef",
+    "name": "Stoplight Parrotfish",
+    "length_cm": {
+      "min": 20,
+      "max": 60
+    },
+    "icon": "icons/items/stoplight_parrotfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Marsh",
+    "name": "Striped Killifish",
+    "length_cm": {
+      "min": 8,
+      "max": 18
+    },
+    "icon": "icons/items/striped_killifish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Beach",
+    "name": "Striped Mullet",
+    "length_cm": {
+      "min": 20,
+      "max": 60
+    },
+    "icon": "icons/items/striped_mullet.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Oasis",
+    "name": "Striped Snakehead",
+    "length_cm": {
+      "min": 30,
+      "max": 90
+    },
+    "icon": "icons/items/striped_snakehead.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Glacier",
+    "name": "Sturgeon",
+    "length_cm": {
+      "min": 120,
+      "max": 200
+    },
+    "icon": "icons/items/sturgeon.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Snowy Mountains",
+    "name": "Sunbleak",
+    "length_cm": {
+      "min": 8,
+      "max": 12
+    },
+    "icon": "icons/items/sunbleak.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Wetlands",
+    "name": "Sunfish",
+    "length_cm": {
+      "min": 2,
+      "max": 4
+    },
+    "icon": "icons/items/sunfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Fiery Wastes",
+    "name": "Sunscorch Carp",
+    "length_cm": {
+      "min": 30,
+      "max": 60
+    },
+    "icon": "icons/items/sunscorch_carp.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Swamp",
+    "name": "Swamp Bass",
+    "length_cm": {
+      "min": 30,
+      "max": 100
+    },
+    "icon": "icons/items/swamp_bass.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Swamp",
+    "name": "Swamp Darter",
+    "length_cm": {
+      "min": 3,
+      "max": 5
+    },
+    "icon": "icons/items/swamp_darter.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Ocean",
+    "name": "Swordfish",
+    "length_cm": {
+      "min": 150,
+      "max": 445
+    },
+    "icon": "icons/items/swordfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Desert",
+    "name": "Swordtail",
+    "length_cm": {
+      "min": 6,
+      "max": 12
+    },
+    "icon": "icons/items/swordtail.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Snowy Forest",
+    "name": "Taimen",
+    "length_cm": {
+      "min": 70,
+      "max": 150
+    },
+    "icon": "icons/items/taimen.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Rainforest",
+    "name": "Tambaqui",
+    "length_cm": {
+      "min": 60,
+      "max": 110
+    },
+    "icon": "icons/items/tambaqui.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Archipelago",
+    "name": "Tarpon",
+    "length_cm": {
+      "min": 60,
+      "max": 250
+    },
+    "icon": "icons/items/tarpon.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Plains",
+    "name": "Tench",
+    "length_cm": {
+      "min": 25,
+      "max": 70
+    },
+    "icon": "icons/items/tench.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Hot Springs",
+    "name": "Three-spot Gourami",
+    "length_cm": {
+      "min": 10,
+      "max": 20
+    },
+    "icon": "icons/items/three_spot_gourami.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Mountains",
+    "name": "Threespine Stickleback",
+    "length_cm": {
+      "min": 4,
+      "max": 8
+    },
+    "icon": "icons/items/threespine_stickleback.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Kelp Forest",
+    "name": "Tiger Rockfish",
+    "length_cm": {
+      "min": 45,
+      "max": 90
+    },
+    "icon": "icons/items/tiger_rockfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Forest",
+    "name": "Tiger Trout",
+    "length_cm": {
+      "min": 30,
+      "max": 55
+    },
+    "icon": "icons/items/tiger_trout.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Savannah",
+    "name": "Tigerfish",
+    "length_cm": {
+      "min": 40,
+      "max": 105
+    },
+    "icon": "icons/items/tigerfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Desert",
+    "name": "Tinfoil Barb",
+    "length_cm": {
+      "min": 20,
+      "max": 50
+    },
+    "icon": "icons/items/tinfoil_barb.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Shallow Ocean",
+    "name": "Tomtate",
+    "length_cm": {
+      "min": 15,
+      "max": 30
+    },
+    "icon": "icons/items/tomtate.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Ice Shelf",
+    "name": "Toothfish",
+    "length_cm": {
+      "min": 60,
+      "max": 100
+    },
+    "icon": "icons/items/toothfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Hills",
+    "name": "Topside Grayling",
+    "length_cm": {
+      "min": 25,
+      "max": 60
+    },
+    "icon": "icons/items/topside_grayling.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Tropical Coast",
+    "name": "Tropic Grunt",
+    "length_cm": {
+      "min": 15,
+      "max": 30
+    },
+    "icon": "icons/items/tropic_grunt.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Tropical Coast",
+    "name": "Tropics Pompano",
+    "length_cm": {
+      "min": 20,
+      "max": 45
+    },
+    "icon": "icons/items/tropics_pompano.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Cliffs",
+    "name": "Turbot",
+    "length_cm": {
+      "min": 30,
+      "max": 70
+    },
+    "icon": "icons/items/turbot.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Savannah",
+    "name": "Upside-down Catfish",
+    "length_cm": {
+      "min": 8,
+      "max": 15
+    },
+    "icon": "icons/items/upside_down_catfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Snowy Forest",
+    "name": "Vendace",
+    "length_cm": {
+      "min": 15,
+      "max": 30
+    },
+    "icon": "icons/items/vendace.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Kelp Forest",
+    "name": "Vermilion Rockfish",
+    "length_cm": {
+      "min": 35,
+      "max": 70
+    },
+    "icon": "icons/items/vermilion_rockfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Mountains",
+    "name": "Vundu",
+    "length_cm": {
+      "min": 60,
+      "max": 150
+    },
+    "icon": "icons/items/vundu.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Ocean",
+    "name": "Wahoo",
+    "length_cm": {
+      "min": 100,
+      "max": 210
+    },
+    "icon": "icons/items/wahoo.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Plains",
+    "name": "Walleye",
+    "length_cm": {
+      "min": 30,
+      "max": 80
+    },
+    "icon": "icons/items/walleye.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Wetlands",
+    "name": "Warmouth",
+    "length_cm": {
+      "min": 10,
+      "max": 28
+    },
+    "icon": "icons/items/warmouth.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Beach",
+    "name": "Weakfish",
+    "length_cm": {
+      "min": 30,
+      "max": 90
+    },
+    "icon": "icons/items/weakfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "River",
+    "name": "Wels Catfish",
+    "length_cm": {
+      "min": 60,
+      "max": 250
+    },
+    "icon": "icons/items/wels_catfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Wetlands",
+    "name": "Wetlands Gar",
+    "length_cm": {
+      "min": 50,
+      "max": 130
+    },
+    "icon": "icons/items/wetlands_gar.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Medow",
+    "name": "White Bream",
+    "length_cm": {
+      "min": 15,
+      "max": 35
+    },
+    "icon": "icons/items/white_bream.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Plains",
+    "name": "White Crappie",
+    "length_cm": {
+      "min": 15,
+      "max": 38
+    },
+    "icon": "icons/items/white_crappie.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Frozen Ocean",
+    "name": "White Flounder",
+    "length_cm": {
+      "min": 20,
+      "max": 60
+    },
+    "icon": "icons/items/white_flounder.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Hot Springs",
+    "name": "White River Spinedace",
+    "length_cm": {
+      "min": 6,
+      "max": 11
+    },
+    "icon": "icons/items/white_river_spinedace.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Barrens",
+    "name": "White Sands Pupfish",
+    "length_cm": {
+      "min": 4,
+      "max": 7
+    },
+    "icon": "icons/items/white_sands_pupfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Snowy Mountains",
+    "name": "White Sturgeon",
+    "length_cm": {
+      "min": 150,
+      "max": 300
+    },
+    "icon": "icons/items/white_sturgeon.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Plains",
+    "name": "White Sucker",
+    "length_cm": {
+      "min": 25,
+      "max": 60
+    },
+    "icon": "icons/items/white_sucker.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Ice Wastes",
+    "name": "Whiteout Herring",
+    "length_cm": {
+      "min": 20,
+      "max": 36
+    },
+    "icon": "icons/items/whiteout_herring.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Beach",
+    "name": "Whiting",
+    "length_cm": {
+      "min": 20,
+      "max": 35
+    },
+    "icon": "icons/items/whiting.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Ice Shelf",
+    "name": "Winter Dragonfish",
+    "length_cm": {
+      "min": 15,
+      "max": 30
+    },
+    "icon": "icons/items/winter_dragonfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Snowy Forest",
+    "name": "Winter Salmon",
+    "length_cm": {
+      "min": 50,
+      "max": 100
+    },
+    "icon": "icons/items/winter_salmon.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Reef",
+    "name": "Wrasse",
+    "length_cm": {
+      "min": 15,
+      "max": 30
+    },
+    "icon": "icons/items/wrasse.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Reef",
+    "name": "Yellow Boxfish",
+    "length_cm": {
+      "min": 10,
+      "max": 45
+    },
+    "icon": "icons/items/yellow_boxfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Wetlands",
+    "name": "Yellow Bullhead",
+    "length_cm": {
+      "min": 20,
+      "max": 45
+    },
+    "icon": "icons/items/yellow_bullhead.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Plains",
+    "name": "Yellow Perch",
+    "length_cm": {
+      "min": 12,
+      "max": 38
+    },
+    "icon": "icons/items/yellow_perch.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Beach",
+    "name": "Yellowfin Croaker",
+    "length_cm": {
+      "min": 20,
+      "max": 50
+    },
+    "icon": "icons/items/yellowfin_croaker.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Ocean",
+    "name": "Yellowfin Tuna",
+    "length_cm": {
+      "min": 80,
+      "max": 200
+    },
+    "icon": "icons/items/yellowfin_tuna.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Reef",
+    "name": "Yellowstripe Goatfish",
+    "length_cm": {
+      "min": 20,
+      "max": 38
+    },
+    "icon": "icons/items/yellowstripe_goatfish.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Archipelago",
+    "name": "Yellowtail Snapper",
+    "length_cm": {
+      "min": 25,
+      "max": 70
+    },
+    "icon": "icons/items/yellowtail_snapper.png"
+  },
+  {
+    "type": "Fish",
+    "biome": "Medow",
+    "name": "Zander",
+    "length_cm": {
+      "min": 30,
+      "max": 100
+    },
+    "icon": "icons/items/zander.png"
+  },
+  {
+    "type": "Junk",
+    "biome": "Any",
+    "name": "Soggy Newspaper",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/soggy_newspaper.png"
+  },
+  {
+    "type": "Junk",
+    "biome": "Any",
+    "name": "Plastic Bottle",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/plastic_bottle.png"
+  },
+  {
+    "type": "Junk",
+    "biome": "Any",
+    "name": "Empty Drink Can",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/empty_drink_can.png"
+  },
+  {
+    "type": "Junk",
+    "biome": "Any",
+    "name": "Old Lottery Ticket",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/old_lottery_ticket.png"
+  },
+  {
+    "type": "Junk",
+    "biome": "Any",
+    "name": "Empty Tin Can",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/empty_tin_can.png"
+  },
+  {
+    "type": "Junk",
+    "biome": "Any",
+    "name": "Plastic Fork",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/plastic_fork.png"
+  },
+  {
+    "type": "Junk",
+    "biome": "Any",
+    "name": "Plastic Knife",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/plastic_knife.png"
+  },
+  {
+    "type": "Junk",
+    "biome": "Any",
+    "name": "Plastic Spoon",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/plastic_spoon.png"
+  },
+  {
+    "type": "Junk",
+    "biome": "Any",
+    "name": "Plastic Spork",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/plastic_spork.png"
+  },
+  {
+    "type": "Junk",
+    "biome": "Any",
+    "name": "Waterlogged Book",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/waterlogged_book.png"
+  },
+  {
+    "type": "Junk",
+    "biome": "Any",
+    "name": "Cassette Tape",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/cassette_tape.png"
+  },
+  {
+    "type": "Junk",
+    "biome": "Any",
+    "name": "Broken CD",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/broken_cd.png"
+  },
+  {
+    "type": "Junk",
+    "biome": "Any",
+    "name": "Floppy Disk",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/floppy_disk.png"
+  },
+  {
+    "type": "Junk",
+    "biome": "Any",
+    "name": "VHS Tape",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/vhs_tape.png"
+  },
+  {
+    "type": "Junk",
+    "biome": "Any",
+    "name": "Stuffed Toy",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/stuffed_toy.png"
+  },
+  {
+    "type": "Junk",
+    "biome": "Any",
+    "name": "Old Boot",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/old_boot.png"
+  },
+  {
+    "type": "Junk",
+    "biome": "Any",
+    "name": "Broken Umbrella",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/broken_umbrella.png"
+  },
+  {
+    "type": "Junk",
+    "biome": "Any",
+    "name": "Broken Glasses",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/broken_glasses.png"
+  },
+  {
+    "type": "Junk",
+    "biome": "Any",
+    "name": "Bent Spoon",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/bent_spoon.png"
+  },
+  {
+    "type": "Junk",
+    "biome": "Any",
+    "name": "Rusty Padlock",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/rusty_padlock.png"
+  },
+  {
+    "type": "Junk",
+    "biome": "Any",
+    "name": "Coat Hanger",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/coat_hanger.png"
+  },
+  {
+    "type": "Junk",
+    "biome": "Any",
+    "name": "Old Key",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/old_key.png"
+  },
+  {
+    "type": "Junk",
+    "biome": "Any",
+    "name": "Tangled Fishing Line",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/tangled_fishing_line.png"
+  },
+  {
+    "type": "Junk",
+    "biome": "Any",
+    "name": "Glass Bottle",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/glass_bottle.png"
+  },
+  {
+    "type": "Junk",
+    "biome": "Any",
+    "name": "Glass Jar",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/glass_jar.png"
+  },
+  {
+    "type": "Junk",
+    "biome": "Any",
+    "name": "Chipped Mug",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/chipped_mug.png"
+  },
+  {
+    "type": "Reagent",
+    "biome": "Any",
+    "name": "Duckweed",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/duckweed.png"
+  },
+  {
+    "type": "Reagent",
+    "biome": "Any",
+    "name": "Cattail",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/cattail.png"
+  },
+  {
+    "type": "Reagent",
+    "biome": "Any",
+    "name": "Reed",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/reed.png"
+  },
+  {
+    "type": "Reagent",
+    "biome": "Any",
+    "name": "Stormglass",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/stormglass.png"
+  },
+  {
+    "type": "Reagent",
+    "biome": "Any",
+    "name": "Ember Newt",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/ember_newt.png"
+  },
+  {
+    "type": "Reagent",
+    "biome": "Any",
+    "name": "Moonweave Algae",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/moonweave_algae.png"
+  },
+  {
+    "type": "Reagent",
+    "biome": "Any",
+    "name": "Riverheart Pearl",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/riverheart_pearl.png"
+  },
+  {
+    "type": "Reagent",
+    "biome": "Any",
+    "name": "River Quartz",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/river_quartz.png"
+  },
+  {
+    "type": "Reagent",
+    "biome": "Any",
+    "name": "Whispering Reed",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/whispering_reed.png"
+  },
+  {
+    "type": "Reagent",
+    "biome": "Any",
+    "name": "Thunderstone Pebble",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/thunderstone_pebble.png"
+  },
+  {
+    "type": "Reagent",
+    "biome": "Any",
+    "name": "Dew Pearl",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/dew_pearl.png"
+  },
+  {
+    "type": "Reagent",
+    "biome": "Any",
+    "name": "Glowmoss",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/glowmoss.png"
+  },
+  {
+    "type": "Reagent",
+    "biome": "Any",
+    "name": "Moonbloom Lily",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/moonbloom_lily.png"
+  },
+  {
+    "type": "Reagent",
+    "biome": "Any",
+    "name": "Tree Pitch",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/tree_pitch.png"
+  },
+  {
+    "type": "Reagent",
+    "biome": "Any",
+    "name": "Stonewort",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/stonewort.png"
+  },
+  {
+    "type": "Reagent",
+    "biome": "Any",
+    "name": "Water Strider",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/water_strider.png"
+  },
+  {
+    "type": "Reagent",
+    "biome": "Any",
+    "name": "Heron Down",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/heron_down.png"
+  },
+  {
+    "type": "Reagent",
+    "biome": "Any",
+    "name": "Crayfish Molt",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/crayfish_molt.png"
+  },
+  {
+    "type": "Reagent",
+    "biome": "Any",
+    "name": "Frogspawn",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/frogspawn.png"
+  },
+  {
+    "type": "Reagent",
+    "biome": "Any",
+    "name": "Marsh Marigold",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/marsh_marigold.png"
+  },
+  {
+    "type": "Reagent",
+    "biome": "Any",
+    "name": "Willow Bark",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/willow_bark.png"
+  },
+  {
+    "type": "Reagent",
+    "biome": "Any",
+    "name": "Mica",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/mica.png"
+  },
+  {
+    "type": "Reagent",
+    "biome": "Any",
+    "name": "Reed Seed",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/reed_seed.png"
+  },
+  {
+    "type": "Reagent",
+    "biome": "Any",
+    "name": "Dragonfly",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/dragonfly.png"
+  },
+  {
+    "type": "Reagent",
+    "biome": "Any",
+    "name": "Snail Shell",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/snail_shell.png"
+  },
+  {
+    "type": "Reagent",
+    "biome": "Any",
+    "name": "Fish Scale",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/fish_scale.png"
+  },
+  {
+    "type": "Reagent",
+    "biome": "Any",
+    "name": "Bog Iron Flake",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/bog_iron_flake.png"
+  },
+  {
+    "type": "Reagent",
+    "biome": "Any",
+    "name": "Clay",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/clay.png"
+  },
+  {
+    "type": "Reagent",
+    "biome": "Any",
+    "name": "Silt",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/silt.png"
+  },
+  {
+    "type": "Reagent",
+    "biome": "Any",
+    "name": "Algae",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/algae.png"
+  },
+  {
+    "type": "Reagent",
+    "biome": "Any",
+    "name": "Lily Petal",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/lily_petal.png"
+  },
+  {
+    "type": "Reagent",
+    "biome": "Any",
+    "name": "Watermint",
+    "length_cm": {
+      "min": null,
+      "max": null
+    },
+    "icon": "icons/items/watermint.png"
+  }
+]

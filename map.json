@@ -1,0 +1,62 @@
+{
+	"config": {
+		"rings": 4,
+		"margin": 16,
+		"pxStepDiv": 16,
+		"borderDiv": 8
+	},
+	"defaults": {
+		"lockedByRing": {
+			"1": false,
+			"2": true,
+			"3": true,
+			"4": true
+		},
+		"costByRing": {
+			"1": 0,
+			"2": 8,
+			"3": 24,
+			"4": 96
+		},
+		"pondGrass": "icons/Pond/pondPlains.png"
+	},
+	"tiles": [
+		{ "ring": 1, "idx": 1, "biome": "Plains", "image": "icons/Pond/pondPlains.png", "pondGrass": "icons/Pond/pondPlains.png" },
+		{ "ring": 2, "idx": 1, "biome": "River", "image": "icons/Pond/pondRiver.png", "pondGrass": "icons/Pond/pondRiver.png", "tag": "River" },
+		{ "ring": 2, "idx": 2, "biome": "Hills", "image": "icons/Pond/pondHills.png", "pondGrass": "icons/Pond/pondHills.png" },
+		{ "ring": 2, "idx": 3, "biome": "Barrens", "image": "icons/Pond/pondBarrens.png", "pondGrass": "icons/Pond/pondBarrens.png" },
+		{ "ring": 2, "idx": 4, "biome": "Medow", "image": "icons/Pond/pondMedow.png", "pondGrass": "icons/Pond/pondMedow.png" },
+		{ "ring": 2, "idx": 5, "biome": "Beach", "image": "icons/Pond/pondBeach.png", "pondGrass": "icons/Pond/pondBeach.png" },
+		{ "ring": 2, "idx": 6, "biome": "Forest", "image": "icons/Pond/pondForest.png", "pondGrass": "icons/Pond/pondForest.png" },
+		{ "ring": 3, "idx": 1, "biome": "Swamp", "image": "icons/Pond/pondSwamp.png", "pondGrass": "icons/Pond/pondSwamp.png" },
+		{ "ring": 3, "idx": 2, "biome": "Mountains", "image": "icons/Pond/pondMountains.png", "pondGrass": "icons/Pond/pondMountains.png" },
+		{ "ring": 3, "idx": 3, "biome": "Desert", "image": "icons/Pond/pondDesert.png", "pondGrass": "icons/Pond/pondDesert.png" },
+		{ "ring": 3, "idx": 4, "biome": "Scrapsylvania", "image": "icons/Pond/pondScrapsylvania.png", "pondGrass": "icons/Pond/pondScrapsylvania.png" },
+		{ "ring": 3, "idx": 5, "biome": "Glacier", "image": "icons/Pond/pondGlacier.png", "pondGrass": "icons/Pond/pondGlacier.png" },
+		{ "ring": 3, "idx": 6, "biome": "Snowy Mountains", "image": "icons/Pond/pondSnowyMountains.png", "pondGrass": "icons/Pond/pondSnowyMountains.png" },
+		{ "ring": 3, "idx": 7, "biome": "Cove", "image": "icons/Pond/pondCove.png", "pondGrass": "icons/Pond/pondCove.png" },
+		{ "ring": 3, "idx": 8, "biome": "Bay", "image": "icons/Pond/pondBay.png", "pondGrass": "icons/Pond/pondBay.png", "tag": "Ocean" },
+		{ "ring": 3, "idx": 9, "biome": "Shallow Ocean", "image": "icons/Pond/pondShallowOcean.png", "pondGrass": "icons/Pond/pondShallowOcean.png", "tag": "Ocean" },
+		{ "ring": 3, "idx": 10, "biome": "Cliffs", "image": "icons/Pond/pondCliffs.png", "pondGrass": "icons/Pond/pondCliffs.png" },
+		{ "ring": 3, "idx": 11, "biome": "Wetlands", "image": "icons/Pond/pondWetlands.png", "pondGrass": "icons/Pond/pondWetlands.png" },
+		{ "ring": 3, "idx": 12, "biome": "Fish Hole", "image": "icons/Pond/pondFishHole.png", "pondGrass": "icons/Pond/pondFishHole.png" },
+		{ "ring": 4, "idx": 1, "biome": "Hot Springs", "image": "icons/Pond/pondHotSprings.png", "pondGrass": "icons/Pond/pondHotSprings.png" },
+		{ "ring": 4, "idx": 2, "biome": "Volcano", "image": "icons/Pond/pondVolcano.png", "pondGrass": "icons/Pond/pondVolcano.png", "tag": "Hot" },
+		{ "ring": 4, "idx": 3, "biome": "Fiery Wastes", "image": "icons/Pond/pondFieryWastes.png", "pondGrass": "icons/Pond/pondFieryWastes.png", "tag": "Hot" },
+		{ "ring": 4, "idx": 4, "biome": "Savannah", "image": "icons/Pond/pondSavannah.png", "pondGrass": "icons/Pond/pondSavannah.png" },
+		{ "ring": 4, "idx": 5, "biome": "Oasis", "image": "icons/Pond/pondOasis.png", "pondGrass": "icons/Pond/pondOasis.png" },
+		{ "ring": 4, "idx": 6, "biome": "Ice Wastes", "image": "icons/Pond/pondIceWastes.png", "pondGrass": "icons/Pond/pondIceWastes.png" },
+		{ "ring": 4, "idx": 7, "biome": "Snowy Forest", "image": "icons/Pond/pondSnowyForest.png", "pondGrass": "icons/Pond/pondSnowyForest.png" },
+		{ "ring": 4, "idx": 8, "biome": "Ice Shelf", "image": "icons/Pond/pondIceShelf.png", "pondGrass": "icons/Pond/pondIceShelf.png" },
+		{ "ring": 4, "idx": 9, "biome": "Frozen Ocean", "image": "icons/Pond/pondFrozenOcean.png", "pondGrass": "icons/Pond/pondFrozenOcean.png", "tag": "Ocean" },
+		{ "ring": 4, "idx": 10, "biome": "Reef", "image": "icons/Pond/pondReef.png", "pondGrass": "icons/Pond/pondReef.png", "tag": "Ocean" },
+		{ "ring": 4, "idx": 11, "biome": "Dark Ocean", "image": "icons/Pond/pondDarkOcean.png", "pondGrass": "icons/Pond/pondDarkOcean.png", "tag": "Ocean" },
+		{ "ring": 4, "idx": 12, "biome": "Deep Ocean", "image": "icons/Pond/pondDeepOcean.png", "pondGrass": "icons/Pond/pondDeepOcean.png", "tag": "Ocean" },
+		{ "ring": 4, "idx": 13, "biome": "Archipelago", "image": "icons/Pond/pondArchipelago.png", "pondGrass": "icons/Pond/pondArchipelago.png", "tag": "Ocean" },
+		{ "ring": 4, "idx": 14, "biome": "Kelp Forest", "image": "icons/Pond/pondKelpForest.png", "pondGrass": "icons/Pond/pondKelpForest.png", "tag": "Ocean" },
+		{ "ring": 4, "idx": 15, "biome": "Fish Farm", "image": "icons/Pond/pondFishFarm.png", "pondGrass": "icons/Pond/pondFishFarm.png", "tag": "Ocean" },
+		{ "ring": 4, "idx": 16, "biome": "Tropical Coast", "image": "icons/Pond/pondTropicalCoast.png", "pondGrass": "icons/Pond/pondTropicalCoast.png" },
+		{ "ring": 4, "idx": 17, "biome": "Rainforest", "image": "icons/Pond/pondRainforest.png", "pondGrass": "icons/Pond/pondRainforest.png" },
+		{ "ring": 4, "idx": 18, "biome": "Marsh", "image": "icons/Pond/pondMarsh.png", "pondGrass": "icons/Pond/pondMarsh.png" }
+	]
+}

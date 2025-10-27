@@ -1,0 +1,570 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>a game about catching fish</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="menu-left">
+  <!-- Top bar -->
+  <div class="topbar">
+    <div class="topbar-inner">
+      <div class="row-inline">
+        <h1>a game about catching fish</h1>
+      </div>
+      <div class="row-inline"><!-- right side intentionally empty --></div>
+    </div>
+  </div>
+
+  <!-- XP bar row -->
+  <div class="xp-topbar">
+    <div class="xpbar-top">
+      <div class="xpbar" aria-label="Experience">
+        <div class="level-chip">Lv <span id="level">0</span></div>
+        <div class="xpfill" id="xpFill"></div>
+        <div class="xptext">
+          <span id="xp">0</span>/<span id="xpNext">5</span> XP
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+
+  <!-- LEFT SIDEBAR -->
+  <div class="drawer open" aria-hidden="false">
+    <div class="drawer-panel">
+      <!-- Currency & points (top of left panel) -->
+      <div class="currency-topbox" aria-live="polite">
+        <div class="money-row">
+          <div class="money-title">Money</div>
+          <div class="money-amount" id="moneySidebar">&pound;0.00</div>
+        </div>
+        <div class="money-row">
+          <div class="exp-title">EXP</div>
+          <div class="exp-amount" id="expSidebar">0 EXP</div>
+        </div>
+        <div class="money-row">
+          <div class="qt-title">Quest Tokens</div>
+          <div class="qt-amount" id="qtSidebar">0 QT</div>
+        </div>
+        <div class="money-row">
+          <div class="talent-title">Talent Points</div>
+          <div class="talent-amount" id="talentSidebar">0</div>
+        </div>
+        <div class="money-row">
+          <div class="dc-title">Darby Coin</div>
+          <div class="dc-amount" id="dcSidebar">0 DC</div>
+        </div>
+      </div>
+      <!-- Currency & points -->
+      <!--
+      <div class="money-box" aria-live="polite" style="display:none">
+        <div class="money-row">
+          <div class="money-title">Money</div>
+          <div class="money-amount" id="moneySidebar">&pound;0.00</div>
+        </div>
+        <div class="money-row">
+          <div class="exp-title">EXP</div>
+          <div class="exp-amount" id="expSidebar">0 EXP</div>
+        </div>
+        <div class="money-row">
+          <div class="qt-title">Quest Tokens</div>
+          <div class="qt-amount" id="qtSidebar">0 QT</div>
+        </div>
+        <div class="money-row">
+          <div class="talent-title">Talent Points</div>
+          <div class="talent-amount" id="talentSidebar">0</div>
+        </div>
+      </div>
+      -->
+
+      <!-- Quick actions under currency -->
+      <div class="sidebar-actions">
+        <button id="openShop"><span class="label">Shop</span></button>
+        <button id="openTalents"><span class="label">Talents</span></button>
+        <button id="openCompendium"><span class="label">Compendium</span></button>
+      </div>
+
+      <!-- Actions -->
+      <details class="panel" open>
+        <summary>Inventory Preview</summary>
+        <div class="panel-body">
+          <!-- Inventory preview -->
+          <div id="invPreview" class="row-inline inv-preview-grid" aria-label="Inventory Preview" style="margin-top:10px"></div>
+          <div class="row-inline" style="gap:8px;flex-wrap:nowrap;margin-top:8px">
+            <button id="openInventory"><span class="label">Inventory</span></button>
+            <button id="sellAllPreview"><span class="label">Sell All</span></button>
+          </div>
+        </div>
+      </details>
+
+      <!-- Quests -->
+      <details class="panel" open>
+        <summary>Quests</summary>
+        <div class="panel-body">
+          <div class="quest-topline">
+            <div>Rerolls: <strong id="questRerolls">1</strong></div>
+            <div>Next +1 in <strong id="questRerollTimer">00:00:00</strong></div>
+          </div>
+          <div id="questList" class="quest-list"></div>
+        </div>
+      </details>
+
+    </div>
+  </div>
+
+  <!-- MAIN -->
+  <main class="wrap">
+    <div class="row-main stacked">
+      <!-- LEFT: Catching -->
+      <div class="col-catch">
+        <details class="panel" open>
+          <summary>Catching</summary>
+          <div class="panel-body catching-tight">
+            <button id="action" class="btn-full">
+              <span class="label">Idle. Click Cast to start.</span>
+              <span class="btn-fill" id="btnFill"></span>
+            </button>
+            <div id="darbyEnterWrap" style="display:none;margin-top:8px">
+              <button id="enterDarby" class="btn-full"><span class="label">Enter the Fishing Darby</span></button>
+            </div>
+            <button id="gear1" class="action-gear icon-cog" aria-label="Rod 1 Settings">âš™</button>
+            <div id="rodMenu1" class="rod-menu" role="menu" aria-label="Rod 1 Settings">
+              <label style="display:block"><input id="rod1AutoCast" type="checkbox" /> Auto Cast</label>
+              <label style="display:block;margin-top:6px"><input id="rod1AutoReel" type="checkbox" /> Auto Reel</label>
+            </div>
+
+            <div class="row-inline" style="justify-content:flex-end;gap:8px;margin-top:6px">
+              <button id="btnSettings" class="icon-cog" aria-label="Settings">&#9881;</button>
+            </div>
+
+            
+            <div id="rod2Wrap" class="rod2-wrap" style="display:none">
+              <button id="action2" class="btn-full">
+                <span class="label">Rod 2: Locked</span>
+                <span class="btn-fill" id="btnFill2"></span>
+              </button>
+              <button id="gear2" class="action-gear icon-cog" aria-label="Rod 2 Settings">âš™</button>
+              <div id="rodMenu2" class="rod-menu" role="menu" aria-label="Rod 2 Settings">
+                <label style="display:block"><input id="rod2AutoCast" type="checkbox" /> Auto Cast</label>
+                <label style="display:block;margin-top:6px"><input id="rod2AutoReel" type="checkbox" /> Auto Reel</label>
+              </div>
+            </div>
+          </div>
+        </details>
+        
+
+        <details class="panel" open>
+          <summary>Trophy Room</summary>
+          <div class="panel-body">
+            <div id="trophyGrid" class="trophy-grid" role="region" aria-label="Trophy Slots"></div>
+          </div>
+        </details>
+        <!-- Alchemy (separate box under trophies) -->
+        <details class="panel" open>
+          <summary>Alchemy</summary>
+          <div class="panel-body">
+            <div class="alchemy-body">
+              <div class="cauldron">
+                <div class="alc-slots" id="alcSlots" aria-label="Cauldron Slots"></div>
+                <div class="row-inline alc-actions">
+                  <button id="alcClear" class="btn-small"><span class="label">Clear</span></button>
+                  <button id="alcBrew" class="btn-small"><span class="label">Brew</span></button>
+                </div>
+                <div id="alcOutcome" class="alc-outcome muted">Expected outcome: (none)</div>
+                <div class="row-inline" style="margin-top:6px">
+                  <button id="openRecipes" class="btn-small"><span class="label">Recipes</span></button>
+                </div>
+              </div>
+              <!-- Ingredient grid intentionally hidden for now -->
+              <div class="alc-inv" style="display:none">
+                <div id="alcInv" class="alc-inv-grid" role="region" aria-label="Alchemy Ingredients"></div>
+              </div>
+              <!-- Progress (right side) -->
+              <div class="alc-progress" id="alcProgress" role="region" aria-label="Alchemy Progress">
+                <div class="alc-progstatus" id="alcProgStatus">Idle.</div>
+                <div class="alc-progbar">
+                  <div class="alc-progfill" id="alcProgFill" style="width:0%"></div>
+                  <div class="alc-progtext" id="alcProgText"></div>
+                </div>
+                <div class="muted" id="alcProgTime" style="display:none"></div>
+              </div>
+
+            </div>
+          </div>
+        </details>
+
+        <details class="panel" open>
+          <summary>Junk Recycler</summary>
+          <div class="panel-body">
+            <div class="junk-recycler" aria-label="Junk Recycler">
+              <div class="alc-slot recycler-slot" id="junkRecyclerSlot" aria-label="Recycler Slot"></div>
+              <div class="junk-recycler-controls">
+                <div class="junk-recycler-progress">
+                  <div class="junk-recycler-progrow">
+                    <div class="junk-recycler-progbars">
+                      <div class="junk-recycler-progcell">
+                        <div class="junk-recycler-progstatus" id="junkRecyclerProgStatus0">Idle.</div>
+                        <div class="junk-recycler-progbar">
+                          <div class="junk-recycler-progfill" id="junkRecyclerProgFill0"></div>
+                          <div class="junk-recycler-progtext" id="junkRecyclerProgText0"></div>
+                        </div>
+                      </div>
+                      <div class="junk-recycler-progcell">
+                        <div class="junk-recycler-progstatus" id="junkRecyclerProgStatus1">Idle.</div>
+                        <div class="junk-recycler-progbar">
+                          <div class="junk-recycler-progfill" id="junkRecyclerProgFill1"></div>
+                          <div class="junk-recycler-progtext" id="junkRecyclerProgText1"></div>
+                        </div>
+                      </div>
+                    </div>
+                    <button id="junkRecyclerClaim" class="btn-small" disabled><span class="label">Claim Reagents (0)</span></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </details>
+      </div>
+
+      <!-- RIGHT: Pond (with tabs), then World -->
+      <div class="col-pond">
+        <details class="panel" open>
+        <summary id="pondSummary">Plains Pond</summary>
+          <div class="panel-body">
+
+            <!-- Subtabs for Pond / Map -->
+            <div class="subtabs" role="tablist" aria-label="Pond Views">
+              <button id="subtabPond" class="subtab is-active" role="tab" aria-selected="true">Pond</button>
+              <button id="subtabMap" class="subtab" role="tab" aria-selected="false">Map</button>
+            </div>
+
+            <!-- Pond view -->
+            <div id="pondView" class="subtab-pane" role="region" aria-label="Pond View">
+              <div class="pond-stage">
+                <canvas id="pondCanvas" class="pond-canvas" aria-label="Pond"></canvas>
+                <div id="pondDark" class="pond-dark"></div>
+                <div id="pondRain" class="pond-rain" style="display:none"></div>
+                <div id="pondFlash" class="pond-flash"></div>
+              </div>
+
+              <div class="pond-controls">
+                <button id="btnNewPond" class="btn-full" style="display:none">
+                  <span class="label">Move to a New Pond</span>
+                </button>
+                <button id="btnChallenges" class="btn-full" style="display:none">
+                  <span class="label">Challenges</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Map view -->
+            <div id="mapView" class="subtab-pane" role="region" aria-label="Map View" hidden>
+              <div class="map-wrap">
+                <svg id="mapSvg" class="map-svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid meet" aria-label="World Map"></svg>
+              </div>
+              <div class="muted" style="margin-top:6px">Hover a hex to see biome name</div>
+            </div>
+
+            
+
+          </div>
+        </details>
+
+        <details class="panel" open>
+          <summary>World</summary>
+          <div class="panel-body">
+            <div id="worldStats" class="world-stats" aria-live="polite"></div>
+          </div>
+        </details>
+      </div>
+    </div>
+  </main>
+
+  <!-- FAB to open right slideout -->
+  <button id="infoFab" class="fab" aria-label="Open Info">Log</button>
+
+  <!-- RIGHT SLIDEOUT -->
+  <aside id="infoPanel" class="rightpanel" aria-hidden="true">
+    <div class="rightpanel-header">
+      <div><strong>Info</strong></div>
+      <button id="closeInfo" class="icon-cog" aria-label="Close">&times;</button>
+    </div>
+    <div class="rightpanel-body">
+      <div class="panel-like fill">
+        <div class="panel-like-header">Stats</div>
+        <div class="panel-like-body">
+          <div id="stats"></div>
+        </div>
+      </div>
+
+      <div class="panel-like fill" style="min-height:0">
+        <div class="panel-like-header">Log</div>
+        <div class="panel-like-body" style="display:flex;flex-direction:column;min-height:0">
+          <div id="log" class="log" aria-live="polite"></div>
+          <div class="chat-row">
+            <input id="chatInput" type="text" placeholder="Type /help for commands¦" />
+            <button id="chatSend"><span class="label">Send</span></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel-like fill" style="margin-top:12px;padding:12px">
+        <button id="openAchievements" class="btn-full"><span class="label">Achievements</span></button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- INVENTORY MODAL -->
+  <div id="inventoryModal" class="modal" aria-hidden="true" role="dialog" aria-label="Inventory">
+    <div class="card inventory-card">
+      <div class="row-inline" style="justify-content:space-between">
+        <strong>Inventory</strong>
+        <button id="closeInv"><span class="label">Close</span></button>
+      </div>
+
+      <div id="invPager" class="row-inline" style="justify-content:space-between;margin-top:8px">
+        <button id="invPrev" class="btn-small"><span class="label">Prev</span></button>
+        <div id="invPageLabel" class="muted">Page 1 / 1</div>
+        <button id="invNext" class="btn-small"><span class="label">Next</span></button>
+      </div>
+
+      <div class="inventory-body-wrap">
+        <div class="inventory-equip-wrap" role="region" aria-label="Equipped Gear">
+          <div class="inventory-equip-title">Equipped Gear</div>
+          <div id="equipGrid" class="equip-grid" aria-label="Equipment Grid"></div>
+        </div>
+
+        <div class="inventory-slots-wrap" role="region" aria-label="Inventory Slots">
+          <div class="inventory-slots-title">Inventory Slots</div>
+          <div id="invGridFull" class="chest-full"></div>
+        </div>
+      </div>
+
+      <div class="row-inline" style="justify-content:space-between;margin-top:8px">
+        <div id="trashSlotModal" class="row-inline" aria-label="Buyback"></div>
+        <div class="row-inline" style="gap:8px">
+          <button id="invRecyclerSend" class="btn-small" disabled><span class="label">Send to Junk Recycler</span></button>
+          <button id="sellAllModal"><span class="label">Sell All Fish</span></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SETTINGS MODAL -->
+  <div id="settingsModal" class="modal" aria-hidden="true" role="dialog" aria-label="Settings">
+    <div class="card" style="min-width:min(560px,90vw)">
+      <div class="row-inline" style="justify-content:space-between">
+        <strong>Settings</strong>
+        <button id="closeSettings" class="icon-cog" aria-label="Close">&times;</button>
+      </div>
+      <div style="margin-top:12px;display:grid;gap:10px">
+        <label><input id="toggleAutoCast" type="checkbox" /> Auto Cast (Rod 1)</label>
+        <label><input id="toggleAutoReel" type="checkbox" /> Auto Reel (Rod 1)</label>
+        <hr />
+        <label><input id="toggleAutoCast2" type="checkbox" /> Auto Cast (Rod 2)</label>
+        <label><input id="toggleAutoReel2" type="checkbox" /> Auto Reel (Rod 2)</label>
+      </div>
+    </div>
+  </div>
+
+  <!-- SHOP MODAL -->
+  <div id="shopModal" class="modal" aria-hidden="true" role="dialog" aria-label="Shop">
+    <div class="card shop-card">
+      <div class="shop-header">
+        <strong>Shop</strong>
+        <div class="shop-header-stats">
+          <div class="shop-money" id="shopMoneyTop">&pound;0.00</div>
+          <div class="shop-exp" id="shopExpTop" style="display:none">0 EXP</div>
+          <div class="shop-qt" id="shopQtTop" style="display:none">0 QT</div>
+        </div>
+      </div>
+
+      <div class="shop-tabs" role="tablist" aria-label="Shop Tabs">
+        <button id="tabExp" class="shop-tab is-active" role="tab" aria-selected="true">EXP</button>
+        <button id="tabMoney" class="shop-tab" role="tab" aria-selected="false">Money</button>
+        <button id="tabQuest" class="shop-tab" role="tab" aria-selected="false">Quests</button>
+      </div>
+
+      <div id="shopTiles" class="shop-tiles" role="region" aria-label="Shop Items"></div>
+
+      <div class="row-inline" style="justify-content:space-between;margin-top:8px">
+        <label><input id="shopHidePurchased" type="checkbox" /> Hide purchased</label>
+        <div class="row-inline">
+          <button id="shopPrev" class="btn-small"><span class="label">Prev</span></button>
+          <div id="shopPageLabel" class="muted">Page 1 / 1</div>
+          <button id="shopNext" class="btn-small"><span class="label">Next</span></button>
+        </div>
+      </div>
+
+      <div class="row-inline" style="justify-content:flex-end;margin-top:10px">
+        <button id="closeShop"><span class="label">Close</span></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TALENTS MODAL -->
+  <div id="talentModal" class="modal" aria-hidden="true" role="dialog" aria-label="Talents">
+    <div class="card talents-card">
+      <div class="talent-header">
+        <strong>Talents</strong>
+        <div>Points: <strong id="talentPointsTop">0</strong></div>
+      </div>
+
+      <div class="talent-canvas-wrap">
+        <canvas id="talentCanvas"></canvas>
+        <div class="talent-help">Drag to pan &bull; Wheel to zoom &bull; Click a node</div>
+
+        <div id="talentHud" class="talent-hud" hidden>
+          <div id="talentHudName" class="talent-hud-name">Talent</div>
+          <div id="talentHudDesc" class="talent-hud-desc">Description</div>
+          <div id="talentHudMeta" class="talent-hud-meta">Meta</div>
+          <div style="margin-top:8px">
+            <button id="talentBuy"><span class="label">Buy</span></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="row-inline" style="justify-content:flex-end;margin-top:10px">
+        <button id="closeTalents"><span class="label">Close</span></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ACHIEVEMENTS MODAL -->
+  <div id="achievementsModal" class="modal" aria-hidden="true" role="dialog" aria-label="Achievements">
+    <div class="card achievements-card">
+      <div class="row-inline" style="justify-content:space-between">
+        <strong>Achievements</strong>
+        <button id="closeAchievements"><span class="label">Close</span></button>
+      </div>
+      <div id="achievementsSummary" class="muted" style="margin-top:6px">Catch fish to unlock achievements.</div>
+      <div class="row-inline achievements-controls" style="justify-content:space-between;margin-top:8px">
+        <button id="achievementsPrev" class="btn-small"><span class="label">Prev</span></button>
+        <div id="achievementsPageLabel" class="muted">Page 1 / 3</div>
+        <button id="achievementsNext" class="btn-small"><span class="label">Next</span></button>
+      </div>
+      <div id="achievementsGrid" class="achievements-grid" role="region" aria-label="Achievements Grid"></div>
+    </div>
+  </div>
+
+  <!-- COMPENDIUM MODAL -->
+  <div id="compendiumModal" class="modal" aria-hidden="true" role="dialog" aria-label="Compendium">
+    <div class="card comp-card">
+      <div class="row-inline" style="justify-content:space-between">
+        <strong>Compendium</strong>
+        <button id="closeCompendium" class="icon-cog" aria-label="Close">&times;</button>
+      </div>
+      <div id="compendiumBody" class="comp-body" style="margin-top:10px;"></div>
+      <div class="row-inline" style="justify-content:space-between;margin-top:10px">
+        <button id="compPrev" class="btn-small"><span class="label">Prev</span></button>
+        <div id="compPageLabel" class="muted">Page 1 / 1</div>
+        <button id="compNext" class="btn-small"><span class="label">Next</span></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- CHALLENGES MODAL -->
+  <div id="challengesModal" class="modal" aria-hidden="true" role="dialog" aria-label="Challenges">
+    <div class="card" style="min-width:min(560px,90vw)">
+      <div class="row-inline" style="justify-content:space-between">
+        <strong>Challenges</strong>
+        <button id="closeChallenges" class="icon-cog" aria-label="Close">&times;</button>
+      </div>
+      <div id="challengesList" class="quest-list" style="margin-top:10px"></div>
+    </div>
+  </div>
+
+  <!-- RECIPES MODAL -->
+  <div id="recipesModal" class="modal" aria-hidden="true" role="dialog" aria-label="Recipes">
+    <div class="card" style="min-width:min(560px,90vw)">
+      <div class="row-inline" style="justify-content:space-between">
+        <strong>Recipes</strong>
+        <button id="closeRecipes" class="icon-cog" aria-label="Close">&times;</button>
+      </div>
+      <div id="recipesBody" class="recipes-body" style="margin-top:10px"></div>
+    </div>
+  </div>
+
+  <!-- DARBY MODAL -->
+  <div id="darbyModal" class="modal" aria-hidden="true" role="dialog" aria-label="Fishing Darby">
+    <div class="card" style="min-width:min(720px,95vw)">
+      <div class="row-inline" style="justify-content:space-between">
+        <strong>Fishing Darby</strong>
+        <button id="closeDarby" class="icon-cog" aria-label="Close">&times;</button>
+      </div>
+      <div class="darby-topbar">
+        <div class="darby-timer">
+          <div class="darby-tfill" id="darbyTimerFill"></div>
+          <div class="darby-ttext" id="darbyTimerText">01:00</div>
+        </div>
+      </div>
+      <div class="darby-body">
+        <button id="darbyAction" class="btn-full"><span class="label">Reel</span></button>
+        <div id="darbyCatchGrid" class="darby-grid" aria-label="Darby Catches"></div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ALCHEMY MODAL -->
+  <div id="alchemyModal" class="modal" aria-hidden="true" role="dialog" aria-label="Alchemy">
+    <div class="card alchemy-card">
+      <div class="row-inline" style="justify-content:space-between">
+        <strong>Alchemy</strong>
+        <button id="closeAlchemy" class="icon-cog" aria-label="Close">&times;</button>
+      </div>
+      <div class="alchemy-body">
+        <div class="cauldron">
+          <div class="alc-slots" id="alcSlots" aria-label="Cauldron Slots"></div>
+          <div class="row-inline" style="justify-content:flex-end;gap:8px">
+            <button id="alcClear" class="btn-small"><span class="label">Clear</span></button>
+            <button id="alcBrew"><span class="label">Brew</span></button>
+          </div>
+        </div>
+        <div class="alc-inv">
+          <div class="muted" style="margin-bottom:6px">Click items to add (max 3)</div>
+          <div id="alcInv" class="alc-inv-grid" role="region" aria-label="Alchemy Ingredients"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TROPHY ROOM MODAL (removed; inlined in main panel) -->
+  <!-- <div id="trophyModal" class="modal" aria-hidden="true" role="dialog" aria-label="Trophy Room">
+    <div class="card shop-card">
+      <div class="shop-header">
+        <strong>Trophy Room</strong>
+        <div class="shop-header-stats"></div>
+      </div>
+      <div id="trophyGrid" class="trophy-grid" role="region" aria-label="Trophy Slots"></div>
+      <div class="row-inline" style="justify-content:flex-end;margin-top:10px">
+        <button id="closeTrophy"><span class="label">Close</span></button>
+      </div>
+    </div>
+  </div> -->
+
+  <!-- CONFIRM MODAL -->
+  <div id="confirmModal" class="modal" aria-hidden="true" role="dialog" aria-label="Confirm">
+    <div class="card" style="min-width:min(420px,90vw)">
+      <div class="row-inline" style="justify-content:space-between">
+        <strong id="confirmTitle">Confirm</strong>
+      </div>
+      <div id="confirmText" style="margin-top:10px">Are you sure?</div>
+      <div class="row-inline" style="justify-content:flex-end;margin-top:12px;gap:8px">
+        <button id="confirmCancel"><span class="label">Cancel</span></button>
+        <button id="confirmOk"><span class="label">OK</span></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Fish farm modal removed: now embedded in casting box -->
+
+  <!-- Tooltip -->
+  <div id="tooltip" class="tooltip" role="tooltip"></div>
+
+  <script src="game.js" defer></script>
+</body>
+</html>
